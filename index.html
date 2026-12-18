@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#102029">
-  <title>Aincrad Chronicles 1.0 · Сто горизонтов</title>
+  <title>Aincrad Chronicles 1.1 · Переплетение</title>
   <style>
     :root {
       --bg-dark: #0a0e1a;
@@ -5027,6 +5027,111 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
 #admin-panel-content .adminHero1,#admin-panel-content .labEnemy1{overflow-wrap:anywhere}
 #main-menu .view1 select{max-width:100%}
 
+/* 1.1 • Переплетение */
+body #modal-skills.modal-overlay{padding:10px;align-items:center;background:#020f0fdb;z-index:135}
+body #modal-skills .modal-window.codex11{position:relative;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr) auto;max-width:1710px;width:100%;height:96vh;height:96dvh;max-height:1100px;background:#071f1c;border:1px solid #347962;border-radius:17px;box-shadow:0 12px 90px #000b,inset 0 0 0 4px #0e3029;color:#dcffec;padding:0;gap:0;overflow:hidden}
+body #modal-skills .codex11 button{font:600 13px/1.2 system-ui,sans-serif;cursor:pointer;background:#11352d;border:1px solid #2e5e4d;border-radius:8px;color:#dcf5e7;padding:9px 13px;min-height:39px;min-width:40px;transition:background .12s,border-color .12s}
+body #modal-skills .codex11 button:enabled:hover{border-color:#6bf7ba;background:#1a493b;color:#fff}
+body #modal-skills .codex11 button:disabled{opacity:.55;cursor:default}
+body #modal-skills .codex11 .modal-close-btn{position:static;transform:none;width:40px;height:40px;padding:0;font:24px/1 system-ui}
+.top11,.tools11,.switch11,.zoom11{display:flex;gap:9px;align-items:center}
+.top11{padding:13px 22px;gap:20px;background:linear-gradient(112deg,#123b30,#0b2822 45%,#102d23)}
+.top11>div:first-child{margin-right:auto;min-width:0}
+#modal-skills .top11 small,#modal-skills .copy11 small,#modal-skills .commit11 small{display:block;color:#8ce4b5;font:600 11px/1.45 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.55px}
+#modal-skills .top11 h2{color:#dcffe4;font:800 clamp(21px,2.1vw,30px)/1.22 ui-monospace,monospace;letter-spacing:2px;text-transform:uppercase;text-shadow:0 0 20px #51f59252}
+body #modal-skills .codex11 #points11{border:1px solid #776539;background:#302f20;color:#ffdf8b;white-space:nowrap;min-height:44px}
+#points11 b{font-size:17px}
+body #modal-skills .codex11 #quick11 button{display:grid;place-items:center;width:44px;height:44px;padding:3px;background:#051a17;border:1px solid #3d9573}
+body #modal-skills .codex11 #quick11 button:disabled{border-style:dashed;font-size:20px}
+#quick11 svg{width:34px;height:34px}
+.tools11{padding:9px 20px;background:#0b241e;border-block:1px solid #275340;overflow:auto;scrollbar-width:thin}
+.tools11>*{flex:none}
+body #modal-skills .codex11 .tools11 :is(input,select){background:#061e19!important;border-color:#285849!important;min-height:39px;border-radius:8px!important;font-size:14px;width:min(17vw,208px)}
+#count11{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#9beac1;font-size:13px}
+#modal-skills #available11{color:#ffdc89}
+.canvas11{position:relative;min-height:0;overflow:hidden;background:radial-gradient(ellipse,#0c2e24,#041714 80%)}
+#pan11{position:absolute;inset:0;overflow:hidden;touch-action:none;overscroll-behavior:contain;user-select:none;cursor:grab;-webkit-user-select:none}
+#pan11:active{cursor:grabbing}
+#sheet11{transform-origin:0 0;position:absolute;top:0;left:0;width:1536px;height:784px}
+#sheet11>svg{display:block;width:1536px;height:784px;max-width:none;overflow:visible}
+#sheet11 [data-talent]{cursor:pointer;outline:none}
+#sheet11 [data-talent]:is(:focus-visible,:hover) rect[stroke]{stroke:#e7ffab;stroke-width:4}
+#sheet11 text{pointer-events:none}
+#hint11{position:absolute;left:15px;bottom:11px;font-size:12px;color:#9bcab7;pointer-events:none;background:#071c18d9;padding:5px 10px;border-radius:5px}
+.zoom11{position:absolute;right:13px;bottom:10px;background:#041713bd;padding:3px;border-radius:10px;gap:4px}
+body #modal-skills .codex11 .zoom11 button{padding:7px 9px;min-height:36px;font-size:13px}
+body #modal-skills .zoom11 :is(#less11,#plus11){font-size:19px}
+#detail11{min-height:143px;display:grid;align-items:center;grid-template-columns:74px minmax(0,1fr) minmax(180px,26%);gap:20px;background:linear-gradient(120deg,#11332b,#091f1c);border-top:1px solid #33674e;padding:15px 24px;max-height:32dvh;overflow:auto;overscroll-behavior:contain}
+.magnify11{background:#07231e;box-shadow:inset 0 0 22px #55e8b02e;border:1px solid #4f9973;border-radius:14px;padding:5px}
+.magnify11 svg{display:block;width:100%;aspect-ratio:1}
+.copy11 h3,.aux11 h3{margin:2px 0 4px;font-size:21px;color:#eefcef;line-height:1.2}
+.copy11 p,.aux11 p{font-size:14px;line-height:1.38;color:#c6ddd4}
+.copy11 span{display:block;margin-top:6px;color:#9fe0c6;font-size:13px}
+.commit11{display:flex;flex-direction:column;gap:9px;text-align:center}
+body #modal-skills .codex11 .accept11{background:#75efaf;color:#06251d;border-color:#8bffc5;min-height:44px;font-size:15px}
+body #modal-skills .codex11 .accept11:enabled:hover{background:#aeffca;color:#002b20}
+.keys11{font-size:12px;color:#add2be}
+body #modal-skills .codex11 .keys11 button{display:inline;padding:5px;min-height:30px;font-size:12px;border:0;background:transparent;text-decoration:underline;color:#ffdb91}
+#aux11{position:absolute;inset:0;display:grid;align-items:center;justify-items:center;overflow:auto;background:#02110eeb;padding:15px;z-index:3}
+#aux11[hidden]{display:none}
+#aux11 section{display:grid;gap:12px;border:1px solid #3a775d;background:#0b251f;padding:22px;border-radius:14px;max-width:540px}
+.source11{display:flex;gap:12px;justify-content:space-between;font-size:14px}
+.source11 b{color:#ffda8d}
+#app-container #actions-container button.rune11{display:flex;align-items:center;gap:8px;text-align:left;justify-content:flex-start;background:#112f2b;border:1px solid #335c51;border-radius:9px;padding:9px;min-height:59px;font-size:13px;min-width:0}
+#app-container #actions-container button.rune11:enabled:hover{background:#1d443b;border-color:#80f4b4}
+#app-container #actions-container button.rune11.fav-tech{border-color:#6db690;background:#174337}
+#app-container #actions-container button.rune11.finisher8{border-color:#ffda93;box-shadow:inset 0 0 12px #ffbd471f}
+.rune11 svg{width:36px;height:36px;flex-shrink:0;background:#051c18;border-radius:6px}
+.rune11 small{display:block;font:500 11px/1.5 system-ui;color:#98e6c6}
+@media(max-width:900px){
+ #modal-skills .top11{gap:7px;padding:10px}
+ #modal-skills .top11 h2{letter-spacing:0;font-size:20px}
+ #modal-skills #points11 span,#hint11{display:none}
+ #modal-skills #detail11{padding:12px;gap:12px;grid-template-columns:55px minmax(0,1fr) 175px}
+ #modal-skills .tools11{padding:7px 10px;gap:5px}
+ #modal-skills #count11{display:none}
+}
+@media(max-width:700px){
+ body #modal-skills.modal-overlay{padding:0}
+ body #modal-skills .modal-window.codex11{height:100dvh;max-height:100dvh;border:0;border-radius:0;padding:max(0px,env(safe-area-inset-top)) 0 max(0px,env(safe-area-inset-bottom))}
+ #modal-skills .top11{padding:8px;display:grid;grid-template-columns:1fr auto auto;gap:6px}
+ #modal-skills .top11 h2{font-size:18px}
+ #modal-skills .top11 small{font-size:10px;letter-spacing:.5px}
+ #modal-skills #quick11{grid-row:2;grid-column:1/4;gap:6px}
+ body #modal-skills .codex11 #quick11 button{height:37px;min-height:37px;width:43px;padding:1px}
+ body #modal-skills .codex11 #points11{padding:8px}
+ #modal-skills .tools11{display:grid;grid-template-columns:1fr 1fr auto;gap:5px;overflow:visible;padding:6px 8px}
+ body #modal-skills .codex11 .tools11 :is(input,select){width:100%;min-width:0;font-size:14px!important;padding:7px;min-height:36px}
+ body #modal-skills .codex11 .tools11 button{min-width:0;padding:7px 6px;min-height:35px;font-size:12px}
+ #modal-skills #detail11{grid-template-columns:minmax(0,1fr);padding:10px 12px;gap:8px;min-height:0;max-height:36dvh}
+ .copy11 h3{font-size:17px}.copy11 p{font-size:13px}.copy11 span{font-size:12px}
+ .magnify11{display:none}
+ #modal-skills .commit11{display:flex;flex-direction:row;justify-content:space-between;align-items:center}
+ #modal-skills .commit11>*{flex:1}
+ #modal-skills .commit11 small,#modal-skills .copy11 small{font-size:10px;letter-spacing:1px}
+ .zoom11{bottom:4px;right:6px}
+ #app-container #actions-container button.rune11{font-size:12px;gap:5px;padding:6px}
+ .rune11 svg{width:30px;height:30px}
+}
+@media(max-height:550px){
+ #modal-skills .top11 h2,#modal-skills #quick11,#hint11,.magnify11{display:none}
+ #modal-skills .top11{padding:3px 8px}
+ body #modal-skills .codex11 .tools11{display:flex;overflow:auto;padding:3px 8px;gap:5px}
+ body #modal-skills .codex11 .tools11 :is(input,select){width:145px;min-height:34px}
+ #modal-skills #detail11{min-height:0;max-height:33dvh;grid-template-columns:minmax(0,1fr) 34%;padding:7px;gap:5px}
+ .copy11 h3{font-size:16px}.copy11 p,.copy11 span{font-size:11px}
+ #modal-skills .commit11{flex-direction:column}
+}
+#btn-open-skills.has11{position:relative}
+#btn-open-skills.has11::after{content:attr(data-points);background:#8ff1b6;color:#08261b;border-radius:20px;min-width:16px;padding:2px 4px;font:700 10px/1.2 system-ui}
+@media(max-width:1100px){#btn-open-skills.has11::after{position:absolute;top:0;right:4%}}
+.phone1 #btn-open-skills.has11::after{position:absolute;top:0;right:4%}
+body #modal-skills:not(.active){visibility:hidden}
+@media(min-height:551px){
+ #pan11{bottom:45px}
+ .zoom11{bottom:2px}
+}
+#aux11{align-items:safe center}
   </style>
 </head>
 
@@ -5034,10 +5139,10 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
 
   <!-- CHARACTER CREATION -->
   <div class="creation-overlay active" id="account-overlay" style="z-index:10000">
-    <div class="sky-art" aria-hidden="true"><div class="wordmark"><b>✧　 1.0　 ✧</b>AINCRAD<small>CHRONICLES</small></div><div class="caption9">Сто горизонтов</div></div>
+    <div class="sky-art" aria-hidden="true"><div class="wordmark"><b>✧　 1.1　 ✧</b>AINCRAD<small>CHRONICLES</small></div><div class="caption9">Переплетение</div></div>
     <div class="gate">
     <form class="busy" id="account-form">
-      <div class="sigil">✦　 АЙНКРАД　 /　 1.0</div>
+      <div class="sigil">✦　 АЙНКРАД　 /　 1.1</div>
       <h1>Врата Айнкрада</h1>
       <div class="entry-tabs"><button type="button" aria-pressed="true">Вход</button><button type="button" aria-pressed="false">Регистрация</button></div>
       <label>Электронная почта<input id="account-email" type="email" placeholder="name@example.com" autocomplete="username" required></label>
@@ -5047,7 +5152,7 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       <button class="gold" type="button" id="account-switch" hidden>Сменить аккаунт</button>
       <button class="gold" type="button" id="account-retry" hidden onclick="location.reload()">Повторить подключение</button>
     </form>
-    <small>AINCRAD CHRONICLES　 /　 V 1.0</small></div>
+    <small>AINCRAD CHRONICLES　 /　 V 1.1</small></div>
   </div>
   <div class="creation-overlay" id="creation-overlay">
     <div class="creation-window">
@@ -5303,7 +5408,7 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       <button type="button" data-preview="heal">▷ Лечение</button>
       <button type="button" data-preview="levelup">▷ Уровень</button>
     </div>
-    <footer><span>AINCRAD　 /　 V 1.0</span><button id="account-logout">Выйти из аккаунта</button></footer>
+    <footer><span>AINCRAD　 /　 V 1.1</span><button id="account-logout">Выйти из аккаунта</button></footer>
   </dialog>
   <div class="modal-overlay" id="modal-winter93">
     <section class="modal-window" role="dialog" aria-labelledby="heading93" aria-modal="true">
@@ -5512,29 +5617,31 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
 
   <!-- SKILLS -->
   <div class="modal-overlay" id="modal-skills">
-    <div class="modal-window">
-      <div class="modal-header">
-        <div class="modal-title">📚 ДЕРЕВО НАВЫКОВ</div><button class="modal-close-btn"
-          onclick="closeModal('modal-skills')">✕</button>
+    <section class="modal-window codex11" role="dialog" aria-modal="true" aria-labelledby="codexTitle11">
+      <header class="top11">
+        <div><small id="job11"></small><h2 id="codexTitle11">Древо навыков</h2></div>
+        <div class="switch11" id="quick11" aria-label="Закреплённые навыки"></div>
+        <button id="points11" aria-label="Источники очков и помощь"></button>
+        <button class="modal-close-btn" type="button" aria-label="Закрыть" onclick="closeModal('modal-skills')">×</button>
+      </header>
+      <div class="tools11">
+        <select id="branch11" aria-label="Перейти к ветке"></select>
+        <input id="find11" type="search" autocomplete="off" placeholder="Поиск навыка" aria-label="Найти по названию">
+        <button id="next11" title="Следующий найденный навык">Далее</button>
+        <span id="count11"></span>
+        <button id="available11">Доступные</button>
+        <button id="help11">Правила</button>
+        <button id="refund11">Сброс</button>
       </div>
-      <div class="modal-body">
-        <div
-          style="background:linear-gradient(135deg, rgba(168,85,247,0.15), rgba(126,34,206,0.08)); border:1px solid #c084fc; border-radius:4px; padding:10px;">
-          <div style="font-size:0.9rem; font-weight:bold; color:#e9d5ff;">Скиллы класса: <span
-              id="skills-class-name">—</span></div>
-          <div style="font-size:0.78rem; color:#cbd5e1; margin-top:3px;">Изучай навыки сверху вниз. Развивай все три ветки. Чередуй стихии для комбо. Каждые 10 применений повышают мастерство. Закреплённые навыки идут первыми в бою.</div><div id="skill-summary"></div>
-        </div>
-        <details style="color:#bcdaef;line-height:1.6"><summary style="cursor:pointer">Связки, стихии и метка</summary>
-          Три разных навыка подряд дают бонус на третьем. Повтор начинает цепочку заново. Лечение или вампиризм дают «Жизнь» (+12% HP), защита или возврат маны — «Поток» (+20% MP), остальные — «Натиск» (+40% силы). Обычные действия не расходуют цепочку.<br>
-          Чередуй разные стихии подряд, чтобы получать по 25 очков комбо. На 100 открывается мощный удар.
-          Огонь поджигает, тьма отравляет. Лёд снижает атаку на 25%, молния даёт 25% шанса, что враг ударит себя. Свет помогает чередовать стихии.
-          Метка увеличивает силу следующего атакующего навыка на 50%. Лечение и обычная атака её сохраняют.
-        </details>
-        <div id="skill-tree"></div>
+      <div class="canvas11">
+        <div id="pan11" aria-label="Древо. Перетащи карту или выбери узел."><div id="sheet11"></div></div>
+        <div class="zoom11"><button id="less11" aria-label="Уменьшить">−</button><button id="fit11" title="Показать дерево целиком">100%</button><button id="plus11" aria-label="Увеличить">+</button><button id="center11">К узлу</button></div>
+        <div id="hint11">Колесо или щипок · масштаб　/　Перетащи карту</div>
       </div>
-    </div>
+      <div id="detail11" aria-live="polite"></div>
+      <div class="aux11" id="aux11" hidden></div>
+    </section>
   </div>
-
   <!-- STATUS -->
   <div class="modal-overlay" id="modal-status">
     <div class="modal-window">
@@ -5813,7 +5920,7 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
         <button class="modal-close-btn" type="button" aria-label="Закрыть" onclick="closeModal('modal-whats-new')">✕</button>
       </div>
       <div class="modal-body" id="whats-new-body">
-        <ul class="whats-new-recent"><li><strong>1.0 · Сто горизонтов.</strong> Открой карту из панели навигации. Выбери любой этаж, чтобы увидеть его пейзаж и противников.</li><li><strong>Поединки.</strong> Читай намерение врага, меняй стойку, парируй и пробивай оборону. Подсказки есть в «Правилах поединка».</li><li><strong>Телефон.</strong> На узком экране вид меняется автоматически. В меню можно включить его вручную.</li><li><strong>v9.3 · Два огня.</strong> В городе познакомься с Мирой и Львом. Выбирай места встреч, начинай отношения или оставайся друзьями. В декабре, январе и феврале зажги зимний фонарь и получи открытку на память.</li><li><strong>v9.2 · Осада маяка.</strong> Побеждай врагов, отправляй заряды через «Онлайн → Рейд дня» и забирай общий бонус до полуночи. В чате появились ответы и быстрые фразы.</li><li><strong>v9.1 · Эхо леса.</strong> В поле выбери «Голос в лесу». Судьба Лили меняет главы VIII и X. Открой дневник Лили, чтобы вспомнить свои решения.</li>
+        <ul class="whats-new-recent"><li><strong>1.1 · Переплетение.</strong> В разделе «Навыки» теперь 61 узел и 6 веток для каждого класса. Выбери приём, чтобы увидеть путь к нему. Перемещай карту мышью или пальцем, меняй масштаб колесом или щипком.</li><li><strong>Развитие.</strong> Стартовый навык и 3 очка выдаются сразу. За уровни, победы, боссов и мастерство начисляются новые очки. Справа вверху можно проверить расчёт. Ранее изученные приёмы остаются у героя.</li><li><strong>В бою.</strong> Закрепи до четырёх приёмов. Попробуй щиты, пробой, ускорение откатов и особую технику своего класса. У каждого узла есть описание.</li><li><strong>1.0 · Сто горизонтов.</strong> Открой карту из панели навигации. Выбери любой этаж, чтобы увидеть его пейзаж и противников.</li><li><strong>Поединки.</strong> Читай намерение врага, меняй стойку, парируй и пробивай оборону. Подсказки есть в «Правилах поединка».</li><li><strong>Телефон.</strong> На узком экране вид меняется автоматически. В меню можно включить его вручную.</li><li><strong>v9.3 · Два огня.</strong> В городе познакомься с Мирой и Львом. Выбирай места встреч, начинай отношения или оставайся друзьями. В декабре, январе и феврале зажги зимний фонарь и получи открытку на память.</li><li><strong>v9.2 · Осада маяка.</strong> Побеждай врагов, отправляй заряды через «Онлайн → Рейд дня» и забирай общий бонус до полуночи. В чате появились ответы и быстрые фразы.</li><li><strong>v9.1 · Эхо леса.</strong> В поле выбери «Голос в лесу». Судьба Лили меняет главы VIII и X. Открой дневник Лили, чтобы вспомнить свои решения.</li>
           <li><strong>v9.0 · Звёздные тропы.</strong> Нажми «Тропы» вне боя. Собери минимум три звезды и дойди до портала. Каждый день тебя ждёт новый маршрут, 120 Col и две единицы руды. За пять звёзд открывается бонус созвездия.</li>
           <li><strong>Новый облик Айнкрада.</strong> Примерь класс и расу при создании героя. Следи за ходами противника в бою и отбирай события в журнале. Карта этажа раскрывается под описанием зоны.</li>
           <li><strong>v8.2 · Герой и прогресс.</strong> В инвентаре появился 2D-герой с внешностью по расе, полу и классу. Сравнивай снаряжение и покупай расходники партиями. В достижениях выбирай ближайшие цели, в хрониках — следующую главу.</li>
@@ -6764,7 +6871,7 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
 
     function makeFreshPlayer() {
       const cls = CLASSES_DB[characterProfile.classId];
-      const unlockedSkills = { slash: true }; (cls.skillIds || []).forEach(sid => {
+      const unlockedSkills = { [SKILL_TREES[cls.id].root]:true }; (cls.skillIds || []).forEach(sid => {
         if (SKILLS_DB[sid] && SKILLS_DB[sid].reqCol === 0) unlockedSkills[sid] = true;
       });
       const skillMastery = {};
@@ -6814,11 +6921,11 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
     function getEffectiveMpCost(sid) {
       const sk = SKILLS_DB[sid];
       if (!sk) return 0;
-      return Math.max(1, Math.round(sk.mpCost * (1 - getMasteryCostReduction(sid))));
+      return Math.max(1, Math.round(sk.mpCost * (1 - getMasteryCostReduction(sid))*(trait11(2,0) ? .94:1)));
     }
     function addMasteryExp(sid) {
       const m = getSkillMastery(sid);
-      m.exp++;
+      m.exp++;if(trait11(2,1)&&m.exp%5===4)m.exp++;
       if (m.exp >= 10) {
         m.exp = 0; m.level++;
         playSound('mastery');
@@ -6831,7 +6938,7 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       const rb = getRaceBonusData();
       const ub = getUpgradeBonus(w);
       const wBonus = ub ? ub.atk : 0;
-      return signBonus9('Корона')+Math.round((player.baseAtk + (w.atk || 0) + wBonus + getAchBonus().atk) * rb.atk);
+      return signBonus9('Корона')+Math.round((trait11(0,0)?1.03:1)*(player.baseAtk + (w.atk || 0) + wBonus + getAchBonus().atk) * rb.atk);
     }
     function getTotalDef() {
       const a = ITEMS_DB[player.equippedArmor] || { def: 0 };
@@ -6844,7 +6951,7 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       if (player.classId === 'tank') t = Math.round(t * 1.2);
       if (player.classId === 'knight') t = Math.round(t * 1.25);
       if (player.classId === 'defender') t = Math.round(t * 1.3);
-      return signBonus9('Лебедь')+Math.round(t * rb.def);
+      return signBonus9('Лебедь')+Math.round(t * rb.def*(trait11(1,0)?1.05:1));
     }
     function getTotalCrit() {
       let c = player.baseCrit + getAchBonus().crit;
@@ -6854,7 +6961,7 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       const ubW = getUpgradeBonus(w);
       if (ubW) c += ubW.crit;
       c += getPetCritBonus();
-      return c + getRaceBonusData().crit+signBonus9('Лира');
+      return c + getRaceBonusData().crit+signBonus9('Лира')+(trait11(0,1)?4:0);
     }
     function getTotalMaxHp() {
       const rb = getRaceBonusData();
@@ -6901,8 +7008,9 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       return getTotalAtk() * m * getRaceBonusData().skillDmg;
     }
     function isSkillUnlocked(skillId) {
-      if (skillId === 'slash') return true;
-      return player.unlockedSkills && player.unlockedSkills[skillId];
+      if(!player)return false;
+      const n=book11().index[skillId];
+      return !!n&&(n.arm===-1||paid11(skillId)||(!n.leaf&&!!player.unlockedSkills?.[skillId]));
     }
     function canEquipWeapon(item) {
       if (!item || item.type !== 'weapon') return true;
@@ -7478,6 +7586,11 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
     function updateHUD() {
       if (!player) return;
       refreshHero9();badge92();
+      const left11=purse11().free;
+      const skillLink=ui8('btn-open-skills');
+      skillLink.dataset.points=String(left11);
+      skillLink.title='Очки развития · '+left11;
+      skillLink.classList.toggle('has11',!combatState.active&&book11().nodes.some(n=>canStudy11(n,left11)));
       const maxHp = getTotalMaxHp(), maxMp = getTotalMaxMp();
       document.getElementById('hud-name').textContent = [player.displayMark, player.name, player.displayTitle].filter(Boolean).join(' · ');
       document.getElementById('hud-class').textContent = getClass().name;
@@ -8566,18 +8679,20 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
         const sk = SKILLS_DB[sid];
         if (!sk) return;
         const cost = getEffectiveMpCost(sid);
+        const wait=delay11(combatState.enemy,sid);
         const spent = sk.once && combatState.enemy.finalUsed;
-        if (!spent) cheapestAbilityCost = Math.min(cheapestAbilityCost, cost);
+        if (!spent&&!wait) cheapestAbilityCost = Math.min(cheapestAbilityCost, cost);
         const mLevel = getSkillMastery(sid).level;
-        const label = sk.name.startsWith(sk.icon) ? sk.name : sk.icon+' '+sk.name;
-        const btn = createActionButton(label+' · '+(spent ? 'Использовано' : cost+' MP')+(mLevel?' · ★'+mLevel:''), 'btn-skill', () => playerActionSkillUse(sid));
-        btn.title = skillSigns[getSkillElement(sid)]+' · '+sk.desc;
-        if(sequence.length===2&&!sequence.includes(sid)&&!spent){
-          btn.classList.add('finisher8');
-          btn.textContent+=' · '+chainType(sk);
-        }
-        if (pins.includes(sid)) btn.classList.add('fav-tech');
-        btn.disabled = spent || player.mp < cost;
+        const n=book11().index[sid];
+        const fin=sequence.length===2&&!sequence.includes(sid)&&!spent&&!wait;
+        const btn=createActionButton('','btn-skill rune11',()=>playerActionSkillUse(sid));
+        btn.innerHTML=seal11(n);
+        const text=line8(btn,'span',name11(n));
+        line8(text,'small',spent?'Использовано':wait?'Откат · '+wait+' х.':cost+' MP'+(fin?' · '+chainType(sk):mLevel?' · ★'+mLevel:''));
+        btn.title=skillSigns[getSkillElement(sid)]+' · '+explain11(sk)+(sk.cd?' · Откат '+sk.cd+' х.':'');
+        if(fin)btn.classList.add('finisher8');
+        if(pins.includes(sid))btn.classList.add('fav-tech');
+        btn.disabled=spent||wait>0||player.mp<cost;
         if (visible++ < 4) c.appendChild(btn);
         else rest.appendChild(btn);
       });
@@ -8754,7 +8869,8 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       if (!combatState.enemy) return;
       const e = combatState.enemy;
       const addTag = (t) => { const d = document.createElement('div'); d.className = 'debuff-tag'; d.textContent = t; c.appendChild(d); };
-      if (e.techMark) addTag('🎯 Метка +50%');
+      if(e.shield11)addTag('Щит героя · '+e.shield11+' HP');
+      if(e.techMark)addTag(trait11(5,1)?'🎯 Метка +65%':'🎯 Метка +50%');
       if (e.defDebuff > 0) addTag(`🔥 -${e.defDebuff} DEF`);
       if (e.bleedTurns > 0) addTag(`🩸 Кровь ${e.bleedTurns}х`);
       if (e.frozenTurns > 0) addTag(`❄️ Зам. ${e.frozenTurns}х`);
@@ -8898,6 +9014,7 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       if(ids.length<3)return 1;
       const type=chainType(SKILLS_DB[id]);
       enemy.chainIds=[];
+      if(trait11(2,3))player.mp=Math.min(getTotalMaxMp(),player.mp+5);
       let label='+40% к силе удара';
       if(type==='Жизнь'){
         const hp=Math.min(getTotalMaxHp()-player.hp,Math.ceil(getTotalMaxHp()*.12));
@@ -8915,6 +9032,7 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       if (!combatState.active) return;
       const sk = SKILLS_DB[skillId];
       if (!sk || !getClass().skillIds.includes(skillId)) return;
+      if(combatState.enemy?.duel?.busy||delay11(combatState.enemy,skillId))return;
       if (sk.once && combatState.enemy.finalUsed) {showToast('Особая техника уже использована');return;}
       if (!isSkillUnlocked(skillId)) { showToast('Скилл не изучен!'); return; }
       const cost = getEffectiveMpCost(skillId);
@@ -8935,15 +9053,16 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       }
 
       if (sk.isHeal) {
-        const heal = Math.round(getTotalMaxHp() * sk.healPct * getRaceBonusData().healMult);
+        const heal = Math.min(getTotalMaxHp()-player.hp,Math.round(getTotalMaxHp() * sk.healPct * getRaceBonusData().healMult*(trait11(4,0)?1.1:1)));
         player.hp = Math.min(getTotalMaxHp(), player.hp + heal);
         spawnFloatingNumber(`+${heal} HP`, 'floating-heal');
         addLog(`[${sk.name}] +${heal} HP!`, 'class-skill');
         updateHUD(); enemyTurn(); return;
       }
       const marked = enemy.techMark && !sk.mark;
-      const power = chainPower * (sk.execute && enemy.hp <= enemy.maxHp*.3 ? 6 : sk.dmgMult) * (marked ? 1.5 : 1);
-      if (marked) {enemy.techMark = false;addLog('🎯 Метка активирована · +50% к силе навыка','class-skill');}
+      const resonance=empower11(enemy,sk);
+      const power = resonance*chainPower*(sk.execute && enemy.hp<=enemy.maxHp*.3?6:sk.dmgMult)*(marked?(trait11(5,1)?1.65:1.5):1);
+      if (marked) {enemy.techMark = false;addLog('🎯 Метка активирована · +'+(trait11(5,1)?65:50)+'% к силе навыка','class-skill');}
       if (sk.mark) enemy.techMark = true;
       if (sk.multiHits) {
         let total = 0;
@@ -8958,22 +9077,22 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       } else {
         const isCrit = Math.random() * 100 < (getEffectiveCrit() + (sk.bonusCrit || 0));
         let effDef = enemy.def;
-        if (sk.ignoreDef) effDef = 0;
+        if (sk.ignoreDef || (sk.ambush&&marked)) effDef = 0;
         else if (sk.ignoreDefHalf) effDef = Math.max(0, effDef * 0.5);
         if (enemy.defDebuff) effDef = Math.max(0, effDef - enemy.defDebuff);
-        let atkBase = computeSkillDmg(power, skillId);
+        let atkBase = computeSkillDmg(power, skillId)+(sk.wall||0)*getTotalDef();
         if (combatState.hasteActive) { atkBase *= 1.5; combatState.hasteActive = false; }
         const dmg = applyWeaknessMultiplier(skillId,stanceDamage1(atkBase, effDef, isCrit));
         enemy.hp -= dmg;
         triggerScreenShake();
         if (sk.healPct) {
           const factor = sk.rescue && player.hp < getTotalMaxHp()*.4 ? 2 : 1;
-          const heal = Math.min(getTotalMaxHp()-player.hp,Math.round(getTotalMaxHp()*sk.healPct*factor*getRaceBonusData().healMult));
+          const heal = Math.min(getTotalMaxHp()-player.hp,Math.round(getTotalMaxHp()*sk.healPct*factor*getRaceBonusData().healMult*(trait11(4,0)?1.1:1)));
           player.hp = Math.min(getTotalMaxHp(), player.hp + heal);
           spawnFloatingNumber(`+${heal} HP`, 'floating-heal');
         }
         if (sk.lifesteal) {
-          const heal = Math.round(dmg * sk.lifesteal);
+          const heal = Math.min(getTotalMaxHp()-player.hp,Math.round(dmg * sk.lifesteal*(trait11(4,0)?1.1:1)));
           player.hp = Math.min(getTotalMaxHp(), player.hp + heal);
           spawnFloatingNumber(`+${heal} HP`, 'floating-heal');
         }
@@ -9009,7 +9128,7 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
     function playerActionDefend() {
       if (!combatState.active) return;
       combatState.isDefending = true;
-      const gain = Math.min(getTotalMaxMp() - player.mp, 8);
+      const gain = Math.min(getTotalMaxMp() - player.mp, trait11(1,1)?12:8);
       player.mp += gain;
       playSound('click');
       spawnFloatingNumber(`+${gain} MP`, 'floating-mp');
@@ -9041,7 +9160,7 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       // Урон питомца = 30% от ATK игрока + свой ATK / 4
       const atkBase = Math.round(getTotalAtk() * 0.30 + getPetAtk() * 0.25);
       const isCrit = Math.random() * 100 < 15;
-      let dmg = calculateDamage(atkBase, enemy.def, isCrit);
+      let dmg = calculateDamage(atkBase, enemy.def, isCrit)*(trait11(1,2)?1.2:1);
       dmg = Math.max(1, Math.round(dmg));
 
       enemy.hp -= dmg;
@@ -9133,7 +9252,7 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
         // 🐾 Питомец получает 30% урона
         const p = getPet();
         if (p && p.hp > 0) {
-          const petDmg = Math.max(1, Math.round(dmg * 0.30));
+          const petDmg = dmg>0?Math.max(1, Math.round(dmg * 0.30)):0;
           p.hp -= petDmg;
           if (p.hp <= 0) {
             p.hp = 0;
@@ -9244,7 +9363,9 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       else if (e.isBoss) { player.bossKills++; }
       else addLog(`+${expGain} EXP, +${colGain} Col.`, 'quest');
       if (e.dropTable) e.dropTable.forEach(d => { if (Math.random() <= d.chance * getWorldDropMult()) { addItemToInventory(d.id, 1); addLog(`[ДРОП] ${ITEMS_DB[d.id].name}!`, 'quest'); showToast(`+${ITEMS_DB[d.id].name}`); } });
+      if(player.killsCount<=150&&player.killsCount%10===0)addLog('◆ +1 очко развития за победы','quest');
       if (e.isBoss) {
+        if(!player.bossesDefeated[e.id])addLog('◆ +2 очка развития за нового босса','quest');
         player.bossesDefeated[e.id] = true;
         const nf = e.floor + 1;
         if (nf <= MAX_FLOOR) { player.unlockedFloors[nf] = true; if (nf > player.highestFloor) player.highestFloor = nf; addLog(`[★ БОСС] Открыт Этаж ${nf}!`, 'legendary'); }
@@ -9281,6 +9402,7 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       while (player.exp >= player.maxExp) {
         player.exp -= player.maxExp;
         player.level++;
+        addLog('◆ +1 очко развития · раздел «Навыки»','quest');
         player.maxHp += 20; player.hp = getTotalMaxHp();
         player.maxMp += 7; player.mp = getTotalMaxMp();
         player.baseAtk += 6; player.baseDef += 4; player.baseCrit += 1.0;
@@ -9480,105 +9602,484 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       SKILL_TREES[cid].branches.push({name:branch,skills});
       CLASSES_DB[cid].skillIds.push(...skills);
     }
-    function skillPins() {
-      return Array.isArray(player.skillPins) ? player.skillPins.filter(id=>getClass().skillIds.includes(id) && isSkillUnlocked(id)).slice(0,4) : [];
+    // 1.1 • Переплетение. Стоимость списывается только для узлов, купленных за очки.
+    const stars11 = {}, arts11 = {
+      swordsman:['Резонанс стали','Три удара по 150%. В следующий ход после парирования сила выше на 35%.',{dmgMult:1.5,multiHits:3,riposte:true}],
+      knight:['Золотой дозор','390% силы. Блок и щит на 18% от максимума HP.',{dmgMult:3.9,guard:true,ward:.18}],
+      pyromancer:['Жар-птица','410% силы. По горящей цели сила повышается ещё на 60%.',{dmgMult:4.1,ignite:true}],
+      cleric:['Благовест','350% силы. Лечит на 25% максимума HP и возвращает 12 MP.',{dmgMult:3.5,healPct:.25,restore:12}],
+      hunter:['След кометы','440% силы сквозь половину брони. Ставит метку для следующего удара навыком.',{dmgMult:4.4,ignoreDefHalf:true,mark:true}],
+      thief:['Срез времени','360% силы. Сокращает откат остальных приёмов на два хода и даёт дополнительный фокус.',{dmgMult:3.6,wind:2,charge:1}],
+      tank:['Удар цитадели','300% силы плюс 140% защиты. Блокирует ответный удар как при защите.',{dmgMult:3,wall:1.4,guard:true}],
+      assassin:['Бесшумный шаг','450% силы. Шанс критического удара +35 п. п. По отмеченной цели игнорирует броню.',{dmgMult:4.5,bonusCrit:35,ambush:true}],
+      mage:['Северный крест','410% силы. Заморозка на один ход, по охлаждённой цели сила выше на 35%.',{dmgMult:4.1,freeze:1,frost:true}],
+      undead:['Цена вечности','400% силы. Похищает 25% урона. При HP ниже 40% сила растёт на 40%.',{dmgMult:4,lifesteal:.25,desperate:true}],
+      hacker:['Сбой матрицы','380% силы сквозь броню. Снимает ещё 2 стойкости.',{dmgMult:3.8,ignoreDef:true,fracture:2}],
+      defender:['Зеркало врат','340% силы. Щит на 15% от максимума HP. Враг оглушён на ход.',{dmgMult:3.4,ward:.15,stun:1}],
+      envell_killer:['Петля клинка','Два удара по 195%. Сокращает откат других приёмов на один ход.',{dmgMult:1.95,multiHits:2,wind:1}],
+      envell_mage:['Пульсар','420% силы. За каждый полный заряд фокуса ещё +15% силы. Заряды сохраняются.',{dmgMult:4.2,orbit:true}],
+      electron:['Клетка Теслы','Четыре удара по 115%. Даёт 20 очков стихийного комбо.',{dmgMult:1.15,multiHits:4,spark:20}]
+    };
+    // Название, стихия, MP, откат, сила, особые свойства, описание.
+    const schools11 = [
+      ['Разлом',[
+        ['Искра','fire',6,1,1.25,{charge:1},'Дополнительный фокус.'],
+        ['Дробящий шаг','physical',12,2,1.7,{fracture:1},'Снимает ещё 1 стойкость.'],
+        ['Живой уголь','fire',17,2,1.95,{ignite:true},'По горящей цели +60% силы.'],
+        ['Лезвие бури','lightning',24,2,1.1,{multiHits:3},'Три удара подряд.'],
+        ['Таран разлома','physical',31,3,3.2,{fracture:2,ignoreDefHalf:true},'Игнорирует половину брони и снимает ещё 2 стойкости.'],
+        ['Раскол неба','fire',42,4,4,{discharge:true},'Тратит весь накопленный фокус. Каждый заряд даёт +25% силы.']
+      ]],
+      ['Хранитель',[
+        ['Оберег','holy',7,2,1.05,{ward:.09},'Щит на 9% от максимума HP.'],
+        ['Иней','ice',11,2,1.55,{guard:true},'Блокирует ответ как при защите.'],
+        ['Второй пульс','holy',17,3,1.55,{healPct:.12,rescue:true},'Восстанавливает 12% HP, вдвое больше при HP ниже 40%.'],
+        ['Ледяная кромка','ice',23,3,2.4,{frost:true,freeze:1},'Замораживает на ход. По охлаждённой цели +35% силы.'],
+        ['Живая броня','physical',26,3,2.1,{wall:1.1,guard:true},'Добавляет 110% защиты к силе удара. Блокирует ответ как при защите.'],
+        ['Купол рассвета','holy',39,5,3.3,{ward:.24,healPct:.15},'Щит на 24% и лечение на 15% от максимума HP.']
+      ]],
+      ['Плетение',[
+        ['Прилив','ice',4,2,1.1,{restore:14},'Возвращает 14 MP.'],
+        ['Лунная нить','dark',11,1,1.4,{mark:true},'Ставит метку. Следующий атакующий навык без метки получает +50% силы.'],
+        ['Сдвиг','lightning',16,3,1.9,{wind:1},'Сокращает откат остальных техник на один ход.'],
+        ['Теневой след','dark',22,2,2.25,{lifesteal:.18,ambush:true},'Похищает 18% урона. Игнорирует броню отмеченной цели.'],
+        ['Проводник','lightning',28,3,2.8,{spark:25},'Даёт 25 очков стихийного комбо.'],
+        ['Затмение','dark',40,4,3.6,{harvest:true},'Сила +20% за каждый эффект горения, яда, холода и шока на цели.']
+      ]]
+    ];
+    const traits11=[
+      [['Выучка','Атака +3%.'],['Острие','Шанс крита +4 п. п.'],['Дуэлянт','В равновесии +8% урона героя.'],['Охота','Против боссов +10% урона героя.']],
+      [['Сталь','Защита +5%.'],['Передышка','Защита даёт ещё 4 MP.'],['Подмога','Питомец наносит на 20% больше урона.'],['Страж','При блоке на 15% меньше урона.']],
+      [['Экономия','Расход MP навыками −6%.'],['Ученик','Каждая пятая по счёту единица опыта мастерства даётся бесплатно.'],['Импульс','За смену стихии ещё +5 комбо.'],['Связь','Завершение связки возвращает 5 MP.']],
+      [['Кровь','Ниже 40% HP +10% урона героя.'],['Натиск','В натиске +8% урона героя.'],['Трещина','Бонус урона по уязвимой цели растёт с 55% до 75%.'],['Сокрушение','Пролом снимает ещё 1 стойкость.']],
+      [['Корни','Лечение навыками +10%.'],['Опора','В оплоте входящий урон −8%.'],['Витраж','Щиты навыков крепче на 25%.'],['Каменная кожа','Урон от замаха и ярости босса −12%.']],
+      [['Искатель','В начале боя 1 фокус.'],['След','Метка усиливает навык на 65% вместо 50%.'],['Ответ','Парирование восстанавливает 6 MP.'],['Поток','За пробой стойкости восстанови 10 MP.']]
+    ];
+    SKILLS_DB.en_mage_3.name='💚 Цветение';
+    SKILLS_DB.en_hack_3.name='🌐 Резервный код';
+    function explain11(s){
+      if(s.cd||s.id.startsWith('path_'))return s.desc;
+      const bits=[];
+      if(!s.isHeal)bits.push((s.multiHits?s.multiHits+' × ':'')+Math.round(s.dmgMult*100)+'% силы');
+      if(s.healPct)bits.push('лечение '+Math.round(s.healPct*100)+'% HP');
+      if(s.lifesteal)bits.push('лечение на '+Math.round(s.lifesteal*100)+'% урона');
+      if(s.bonusCrit)bits.push('крит +'+s.bonusCrit+' п. п.');
+      if(s.ignoreDef||s.ignoreDefHalf)bits.push(s.ignoreDef?'игнорирует броню':'игнорирует 50% брони');
+      if(s.defDebuff)bits.push('защита цели −'+s.defDebuff);
+      if(s.bleed)bits.push('кровотечение на '+s.bleed+' х.');
+      if(s.stun)bits.push('оглушение на '+s.stun+' х.');
+      if(s.freeze)bits.push('заморозка на '+s.freeze+' х.');
+      if(s.stealCol)bits.push('крадёт половину награды в Col');
+      const text=bits.join(' · ')||s.desc;
+      return text.charAt(0).toUpperCase()+text.slice(1);
     }
-    function pinSkill(id) {
+    const clean11=s=>s.name.replace(/^[^\p{L}\p{N}]+/u,'').trim();
+    function buildStars11(cid){
+      const tree=SKILL_TREES[cid],cls=CLASSES_DB[cid],index={},arms=[];
+      const root=tree.root,el=paths75[cid][1],other=paths75[cid][2];
+      index[root]={id:root,x:0,y:0,arm:-1,step:0,cost:0,level:1,parents:[],art:0};
+      function technique(id,tuple,level){
+        const [name,element,mpCost,cd,dmgMult,extra,desc]=tuple;
+        SKILLS_DB[id]={id,name,element,mpCost,cd,dmgMult,...extra,icon:'✦',reqLevel:level,reqCol:null,desc};
+        cls.skillIds.push(id);return id;
+      }
+      for(let arm=0;arm<6;arm++){
+        const prefix='sprout_'+cid+'_'+arm+'_',list=[];
+        if(arm<3){
+          list.push(...tree.branches[arm].skills);
+          if(list.length===4)list.push(technique(prefix+'4',['Авангард',other,32,2,3.4,{charge:1,guard:true},'Дополнительный фокус и блок ответа.'],25));
+          if(list.length===5){
+            const [name,desc,extra]=arts11[cid];
+            list.push(technique(prefix+'5',arm===0?[name,el,38,4,4,extra,desc]:['Грань эха',other,36,3,3.3,{orbit:true},'За каждый заряд фокуса +15% силы. Заряды сохраняются.'],32));
+          }
+        }else schools11[arm-3][1].forEach((t,i)=>list.push(technique(prefix+i,t,[1,3,6,10,16,24][i])));
+        const title=arm<3?tree.branches[arm].name:schools11[arm-3][0];
+        const side=arm<3?-1:1,vertical=arm%3-1;
+        traits11[arm].forEach((t,j)=>list.push('leaf_'+arm+'_'+j));
+        const layout=vertical?
+          [[1,1],[2,2,0],[3,2,1],[4,2,2],[5,2,3],[6,3,4,9],[2,3,1],[3,3,6],[4,3,7],[5,3,8]]:
+          [[1,0],[2,0,0],[3,0,1],[4,0,2],[5,0,3],[6,0,4,7,9],[3,-1,1],[4,-1,6],[3,1,1],[4,1,8]];
+        arms.push({title,list});
+        list.forEach((id,step)=>{
+          const [x,y,...parents]=layout[step],leaf=step>=6;
+          const level=Math.max(leaf?[4,8,10,14][step-6]:SKILLS_DB[id].reqLevel,...parents.map(i=>index[list[i]]?.level||1));
+          index[id]={id,arm,step,x:x*side,y:y*(vertical||1),level,cost:[1,1,1,2,2,3,1,1,1,2][step],
+            leaf,art:1+arm*10+step,parents:parents.length?parents.map(i=>list[i]):[root]};
+        });
+      }
+      for(const arm of arms){
+        const final=index[arm.list[5]];
+        final.level=Math.max(final.level,...final.parents.map(id=>index[id].level));
+      }
+      stars11[cid]={index,arms,root,nodes:Object.values(index)};
+    }
+    for(const cid of Object.keys(SKILL_TREES))buildStars11(cid);
+    function book11(){return stars11[getClass().id]}
+    function paid11(id){return player?.sprouts11?.[id]===true}
+    function trait11(a,i){return paid11('leaf_'+a+'_'+i)}
+    function name11(n){return n.leaf?traits11[n.arm][n.step-6][0]:clean11(SKILLS_DB[n.id])}
+    function earned11(){
+      const ranks=getClass().skillIds.reduce((sum,id)=>sum+(Number(player.skillMastery?.[id]?.level)||0),0);
+      const bosses=Object.keys(player.bossesDefeated||{}).filter(id=>player.bossesDefeated[id]&&/^boss_f\d+$/.test(id)).length;
+      return [3,Math.max(0,player.level-1),Math.min(15,Math.floor((player.killsCount||0)/10)),Math.min(40,bosses*2),Math.min(10,Math.floor(ranks/3))];
+    }
+    function purse11(){
+      const earned=earned11().reduce((s,n)=>s+n,0);
+      const spent=book11().nodes.reduce((s,n)=>s+(paid11(n.id)?n.cost:0),0);
+      return {earned,spent,free:Math.max(0,earned-spent)};
+    }
+    function needs11(n){return n.parents.filter(id=>!isSkillUnlocked(id))}
+    function canStudy11(n,free){
+      return !isSkillUnlocked(n.id)&&!needs11(n).length&&player.level>=n.level&&free>=n.cost;
+    }
+    function learnSkill(id){
+      const n=book11().index[id];
+      if(!n||combatState.active||!ownsSession()||!canStudy11(n,purse11().free))return false;
+      player.sprouts11??={};player.sprouts11[id]=true;
+      if(!n.leaf)getSkillMastery(id);
+      playSound('mastery');addLog('✦ Изучено · '+name11(n),'quest');
+      updateHUD();saveGameAuto();return true;
+    }
+    function refund11(){
+      if(combatState.active||!ownsSession()||!purse11().spent)return false;
+      for(const n of book11().nodes)delete player.sprouts11[n.id];
+      player.skillPins=skillPins();updateHUD();saveGameAuto();return true;
+    }
+    function skillPins(){
+      return Array.isArray(player.skillPins)?[...new Set(player.skillPins)].filter(id=>getClass().skillIds.includes(id)&&isSkillUnlocked(id)).slice(0,4):[];
+    }
+    function pinSkill(id){
       const pins=skillPins();
-      if (!isSkillUnlocked(id) || !getClass().skillIds.includes(id)) return;
-      if (pins.includes(id)) pins.splice(pins.indexOf(id),1);
-      else if (pins.length < 4) pins.push(id);
-      else {showToast('Сначала открепи один из четырёх навыков');return;}
-      player.skillPins=pins;
-      saveGameAuto();
-      openSkillsModal();
+      if(!ownsSession()||!isSkillUnlocked(id)||!getClass().skillIds.includes(id))return;
+      if(pins.includes(id))pins.splice(pins.indexOf(id),1);
+      else if(pins.length<4)pins.push(id);
+      else{showToast('Сначала освободи ячейку на панели');return}
+      player.skillPins=pins;saveGameAuto();
+      if(combatState.active&&!combatState.enemy?.duel?.busy)renderCombatButtons();
     }
-
-    function skillParent(tree, sid) {
-      for (const branch of tree.branches) {
-        const index = branch.skills.indexOf(sid);
-        if (index >= 0) return index === 0 ? tree.root : branch.skills[index - 1];
+    function delay11(e,id){return Math.max(0,(e.ready11?.[id]||0)-(e.round9||0))}
+    function empower11(e,s){
+      const d=e.duel,fx=e.effects||{};
+      let factor=1;
+      if(s.ignite&&fx.burn?.turns)factor*=1.6;
+      if(s.frost&&fx.chill?.turns)factor*=1.35;
+      if(s.desperate&&player.hp<getTotalMaxHp()*.4)factor*=1.4;
+      if(s.riposte&&e.riposte11!=null&&e.riposte11===e.round9)factor*=1.35;
+      if(s.orbit)factor+=d.focus*.15;
+      if(s.harvest)factor+=.2*['chill','burn','shock','poison'].filter(k=>fx[k]?.turns>0).length;
+      if(s.discharge){factor+=d.focus*.25;d.focus=0}
+      if(s.wind)for(const id of Object.keys(e.ready11||{}))e.ready11[id]=Math.max(0,e.ready11[id]-s.wind);
+      if(s.cd){e.ready11??={};e.ready11[s.id]=(e.round9||0)+s.cd+1}
+      if(s.spark){comboState.value=Math.min(100,comboState.value+s.spark);comboState.ultimateReady=comboState.value===100;updateComboUI()}
+      if(s.ward){
+        const size=Math.round(getTotalMaxHp()*s.ward*(trait11(4,2)?1.25:1));
+        e.shield11=Math.max(e.shield11||0,size);addLog('Щит · '+e.shield11+' HP до пробития или конца боя.','heal');
       }
-      return null;
+      if(s.charge)d.focus=Math.min(3,d.focus+s.charge);
+      if(s.fracture)d.pressure+=s.fracture;
+      return factor;
     }
-
-    function skillNode(tree, sid) {
-      const skill = SKILLS_DB[sid];
-      const learned = isSkillUnlocked(sid);
-      const parent = skillParent(tree, sid);
-      const needsParent = parent && !isSkillUnlocked(parent);
-      const available = !needsParent && player.level >= skill.reqLevel && player.col >= skill.reqCol;
-      const card = document.createElement('article');
-      card.className = 'skill-shop-item ' + (learned ? 'unlocked' : available ? 'available' : 'locked');
-      const mastery = getSkillMastery(sid);
-      if (skill.once) card.classList.add('final-tech');
-      card.innerHTML = `
-        <strong class="skill-shop-name">${skill.name}</strong>
-        <small>${skill.isHeal ? '💚 Лечение' : skillSigns[getSkillElement(sid)]} · ${getEffectiveMpCost(sid)} MP</small>
-        <span class="skill-shop-desc">${skill.desc}</span>
-        ${learned
-          ? `<span class="skill-shop-req met">✓ Изучено</span><small>Мастерство ${mastery.level} · ${mastery.exp}/10</small>${mastery.level ? `<small>+${Math.round(getMasteryDmgBonus(sid) * 100)}% урона · −${Math.round(getMasteryCostReduction(sid) * 100)}% MP</small>` : ''}`
-          : `<small>Ур. ${skill.reqLevel} · ${skill.reqCol} Col</small>
-             ${needsParent ? `<small>Сначала изучи «${SKILLS_DB[parent].name}»</small>` : ''}
-             <button class="sao-btn mini-btn btn-skill" type="button" ${available ? '' : 'disabled'}>Изучить</button>`}`;
-      if (!learned) card.querySelector('button').onclick = () => learnSkill(sid);
-      else {
-        const pin = document.createElement('button');
-        const pinned = skillPins().includes(sid);
-        pin.className='sao-btn mini-btn pin-tech';
-        pin.textContent=pinned?'★ Открепить':'☆ Закрепить';
-        pin.setAttribute('aria-pressed',String(pinned));
-        pin.onclick=()=>pinSkill(sid);
-        card.appendChild(pin);
+    function reduce11(e,heavy,block){
+      return (block&&trait11(1,3) ? .85:1)*(e.duel.mode===2&&trait11(4,1) ? .92:1)*
+        ((heavy||e.duel.intent==='crush')&&trait11(4,3) ? .88:1);
+    }
+    function boost11(e){
+      return (e.duel.mode===0&&trait11(0,2)?1.08:1)*(e.isBoss&&trait11(0,3)?1.1:1)*
+      (trait11(3,0)&&player.hp<getTotalMaxHp()*.4?1.1:1)*(e.duel.mode===1&&trait11(3,1)?1.08:1);
+    }
+    // Миниатюры 15×15. Буквы задают тень, основной цвет, блик и акцент.
+    const icons11={
+      sword:'...........hhh/..........hha/.........hha/........hha/.......hha/..x...hha/..xx.hha/...xxha/....xx/...b.xx/..b...xx/.b.....x/xx/x',
+      heart:'..aaa.....aaa/.ahhha...ahhaa/ahhaaaa.ahhaaaa/ahaaaaaaaaaaaaa/aaaaaaaaaaaaaaa/baaaaaaaaaaaaab/.baaaaaaaaaaab/..baaaaaaaaab/...baaaaaaab/....baaaaab/.....baaab/......bab/.......b',
+      shield:'......xxx/...xxxhhhxxx/xxxhhhhhhhhhxxx/xaaaaaahaaaaaax/xahaaaahaaaaabx/xahaaaahaaaaabx/xaaaaaahaaaaabx/.xaaaaahaaaabx/.xaaaaahaaaabx/..xaaaahaaabx/...xbaahaabx/....xbbhbbx/......xxx/.......x',
+      bolt:'.......hhhhh/......hhhha/.....hhhha/....hhhha/...hhhaa/..hhhaaaaaaaa/.hhhaaaaaaaa/......aaaab/.....aaaab/....aaaab/...aaaab/..aaab/..aab/.ab',
+      flame:'.......h/.......ha/......ahaa/.....aahha/..a.aaahhaa/..aaaaahhaaa.a/.baaaahhhaaaaa/.baaahhxhaaaab/baaaahxxxhaaabb/baahhxxxxhhaaab/.bahxxxxxxhaab/.bbhxxxxxxhabb/..bbahxxhaabb/....bbaaabb',
+      skull:'....aaaaaaa/..ahhhhaaaaaa/.ahhhaaaaaaaab/.ahhaaaaaaaaab/aaaaaaaaaaaaaab/aaaxxxaaaxxxaab/aaxxxxxaxxxxxab/.bxxxxaaaxxxab/.baaaab.baaaab/...baaaaaaab/...baabababb/...baabababb/....bbbbbbb',
+      drop:'.......h/......aha/......aha/.....ahaaa/....ahhaaaa/...ahhaaaaaa/..ahhaaaaaaab/.ahhaaaaaaaaab/.ahaaaaaaaaaab/.baaaaaaaaaaab/..baaaaaaaaab/..bbaaaaaaabb/....bbbbbbb',
+      gem:'...hhhhhhhhh/..haaahhhaaah/.haaahaahhaaah/haaaahaaahaaaah/hhhhhhhhhhhhhhh/.baaaahaaahaab/..baaahaaahab/...baahaaahb/....bahaaab/.....bhaab/......bhb/.......b',
+      snow:'.......h/....h..a..h/.....hahhh/..h...aha...h/...h...a...h/.h..h..a..h..h/..aaaaaxaaaaa/haaaahxxxhaaaah/..aaaaaxaaaaa/.h..h..a..h..h/...h...a...h/..h...aha...h/.....hahhh/....h..a..h/.......h',
+      star:'.......h/.......h/......aha/......aha/.....aahaa/...aaahhhaaa/hhhhhhhxhhhhhhh/...aaahhhaaa/.....aahaa/......aha/......aha/.......h/.......h',
+      arrow:'........hhhhhhh/.........hhhaah/.........hhaaah/........haaah.h/.......haaah..h/......haaah...h/.....haaah....h/....haaah/...haaah/..haaah/xxhaah/xxaah/xxxah/..xah',
+      leaf:'............aaa/........ahhhhha/......ahhhaaaab/....ahhhaaaahab/...ahhaaaahahaab/..ahaaaahaaaaab/.ahaaaahaaaaab/.ahaaahaaaaaab/.baaahaaaaaab/.baahaaaaaab/..ahaaaaabb/..haaabbb/.hb/h',
+      cross:'.....hhhhh/.....haaab/.....haaab/.....haaab/hhhhhhaaabaaaaa/haaaaaaaaaaaaab/haaaaaaaaaaaaab/haaaaaaaaaaaaab/bbbbbaaaabbbbbb/.....haaab/.....haaab/.....haaab/.....bbbbb',
+      eye:'.....aaaaa/...ahhhhhhaa/..ahhaaaaahaa/.ahaa.xxx.aaha/ahaa.xhhxx.aaha/haaaxhhxxxxaaah/ahaa.xxxxx.aaha/.ahaa.xxx.aaha/..ahhaaaaahaa/...ahhhhhhaa/.....aaaaa',
+      thorn:'..h....x....h/..ha..xxx..ah/..ha..xxx..ah/h.ha...x...ah.h/haaah..x..haaah/haaaah.x.haaaah/.baaaahxhaaaab/..baaaaxaaaab/...baaaaaaab/....baaaaab/.....baaab/......bab/.......b',
+      clock:'...hhhhhhhhh/..haaaaaaaaab/.haaaaahaaaaab/.haaaaahaaaaab/.haaaaahaaaaab/haaaaaahaaaaaab/haaaaaahhhhaaab/haaaaaaaaaaaaab/.baaaaaaaaaaab/.baaaaaaaaaaab/..baaaaaaaaab/...bbbbbbbbb',
+      bow:'...h/....hh......xx/.....hh....xxx/......hh..xxx/.......hh.xx/........hxx/.......xxhh/......xx..hh/.....xx...hh/....xx....ah/..xxx.....ah/.xxx......a/xxx......aa/xx.......a',
+      moon:'......hhhhh/....hhhaaa/...hhhaaa/..hhhaab/.hhhaab/.hhaaab/.hhaaab/.haaaab..x/.baaaaabxxx/..baaaaabbx..h/..bbaaaaaahhh/...bbaaaaaab/.....bbbbbb',
+      vortex:'....aaaaaaa/...ahhhhhhaa/..ahhaaaaahaa/.ahaabbbbbaah/.haab....baaah/haab..hhh.bbah/haab.hhhh..baa/haab.hhaa..baa/.baab.haaaaab/.baab..bbbbb/..baab/....baaaaaa/......bbbb',
+      crown:'.......h/..x...hhh...x/.xxx...a...xxx/..x...aaa...x/..ha.ahhha.ah/..hahaahahaah/..haaaaaxaaab/..haaaxxxaaab/..baaaaaxaaab/...bbbbbbbbb/...hhhhhhhaa/...baaaaaaab',
+      paw:'....ha...ha/...hhaa.hhaa/...baab.baab/ha..bb...bb..ha/hha.........ahh/bab...aaa...bab/.b...ahhaa...b/....ahhaaaa/...ahhaaaaaa/..ahaaaaaaaab/..baaaaaaaaab/..bbbaaabbbbb/.....bbb',
+      potion:'.....xxxxx/.....xhhbx/......hah/......hah/....hhahahh/...haaaaaaah/..haaaaaaaaah/.hhhhhhhhhhaab/.hhhaaaahaaaab/.haaaaahhhaaab/.baaaaaahaaaab/..baaaaaaaaab/...bbbbbbbbb'
+    };
+    const dye11=['ff625f a1264b fff289','69cbff 366cc0 f9dd67','c29aff 724bb4 ffe088','ff9654 b73833 ffe65c','45dfb2 15897c f9f998','fa83bb 9b408d 84fff6','ffe678 d68b39 fffddd','a6e95c 4e924a c5ffac'];
+    const iconList11=[
+      'sword bolt star thorn star crown sword arrow gem skull',
+      'shield sword cross bow shield crown shield potion paw thorn',
+      'drop eye shield heart flame star gem leaf bolt vortex',
+      'flame sword flame bolt thorn star skull sword gem arrow',
+      'shield snow heart snow shield cross leaf shield gem thorn',
+      'drop moon clock eye bolt vortex star eye heart gem'
+    ].map(s=>s.split(' '));
+    const etch11={};
+    function ink11(n){
+      let type=n.arm<0?'crown':iconList11[n.arm][n.step];
+      const s=SKILLS_DB[n.id];
+      if(n.arm>=0&&n.arm<3&&!n.leaf&&n.step<5){
+        type=s.isHeal?'cross':s.bleed?'drop':s.lifesteal?'moon':s.mark?'eye':s.guard?'shield':s.healPct?'heart':s.multiHits?'vortex':s.freeze?'snow':s.bonusCrit>=30&&n.step===3?'skull':type;
       }
-      return card;
+      const color=n.arm<0?6:n.leaf?[6,7,1,0,4,5][n.arm]:({ice:1,fire:3,dark:2,lightning:6,holy:4})[s.element]??[0,1,5,3,4,2][n.arm];
+      const key=type+color;
+      if(etch11[key])return etch11[key];
+      const [a,b,x]=dye11[color].split(' '),tones={a,b,x,h:'fffde3'},rows=icons11[type].split('/'),paths={};
+      rows.forEach((row,y)=>row.split('').forEach((ch,z)=>{
+        if(tones[ch])paths[ch]=(paths[ch]||'')+'M'+z+' '+y+'h1v1h-1Z';
+      }));
+      return etch11[key]='<g shape-rendering="crispEdges" transform="translate(-22.5 '+(-rows.length*1.5)+') scale(3)">'+Object.entries(paths).map(([k,d])=>'<path fill="#'+tones[k]+'" d="'+d+'"/>').join('')+'</g>';
     }
-
-    function openSkillsModal() {
-      const cls = getClass();
-      const tree = SKILL_TREES[cls.id];
-      document.getElementById('skills-class-name').textContent = cls.name;
-      document.getElementById('skill-summary').textContent = 'Ур. '+player.level+' · '+player.col+' Col · Изучено '+cls.skillIds.filter(isSkillUnlocked).length+'/'+cls.skillIds.length+' · Закреплено '+skillPins().length+'/4';
-      const container = document.getElementById('skill-tree');
-      container.innerHTML = '';
-      container.appendChild(skillNode(tree, tree.root));
-      const branches = document.createElement('div');
-      branches.className = 'skill-branches';
-      for (const branch of tree.branches) {
-        const column = document.createElement('section');
-        const title = document.createElement('h3');
-        title.textContent = branch.name+' · '+branch.skills.filter(isSkillUnlocked).length+'/'+branch.skills.length;
-        column.appendChild(title);
-        for (const sid of branch.skills) column.appendChild(skillNode(tree, sid));
-        branches.appendChild(column);
+    function seal11(n){return '<svg viewBox="-28 -28 56 56" aria-hidden="true">'+ink11(n)+'</svg>'}
+    const field11={w:1536,h:784};
+    const pos11=n=>[768+n.x*115,381+n.y*108];
+    const esc11=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+    function wrap11(name){
+      if(name.length<=14)return [name];
+      const list=name.split(' ');
+      if(list.length<2)return [name.slice(0,13)+'…'];
+      const a=list.shift();
+      return [a,list.join(' ')].map(v=>v.length>15?v.slice(0,14)+'…':v);
+    }
+    function sky11(selected,hot,query=''){
+      const {index,nodes}=book11(),free=purse11().free,pins=skillPins(),trace=new Set();
+      function pathTo(n){if(trace.has(n.id))return;trace.add(n.id);n.parents.forEach(id=>pathTo(index[id]))}
+      pathTo(index[selected]);
+      const on=n=>!!isSkillUnlocked(n.id),ready=n=>canStudy11(n,free);
+      const pieces=['<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="784" viewBox="0 0 1536 784" role="group" aria-label="Связи навыков"><defs><linearGradient id="glass11" x2="0" y2="1"><stop stop-color="#14684d"/><stop offset="1" stop-color="#0b3028"/></linearGradient><pattern id="grid11" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#226b51" opacity=".24"/><path d="M0 0h2v2H0" fill="#30694b"/></pattern></defs><rect width="100%" height="100%" fill="#061b18"/><rect width="100%" height="100%" fill="url(#grid11)"/>'];
+      const text=(x,y,label,color,size=13)=>'<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+color+'" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold">'+esc11(label)+'</text>';
+      pieces.push('<g opacity=".5" stroke="#266849" fill="none"><circle cx="768" cy="381" r="96"/><circle cx="768" cy="381" r="101"/><path d="M768 18V748M12 381H1524" stroke-dasharray="2 7"/></g>');
+      for(const n of nodes){
+        const [x,y]=pos11(n);
+        for(const parent of n.parents){
+          const p=index[parent],[px,py]=pos11(p),active=on(n)&&on(p),lit=trace.has(n.id)&&trace.has(parent);
+          const edge='M'+px+' '+py+'L'+x+' '+y;
+          if(active||lit)pieces.push('<path d="'+edge+'" stroke="'+(active?'#31ff9e':'#ffce67')+'" stroke-width="11" opacity=".1"/>');
+          pieces.push('<path d="'+edge+'" stroke="'+(active?'#4ef7a2':lit?'#eec576':on(p)?'#438f6a':'#21523e')+'" stroke-width="'+(active?4:3)+'" '+(lit&&!active?'stroke-dasharray="7 4"':'')+'/>');
+        }
       }
-      container.appendChild(branches);
-      openModal('modal-skills');
-    }
-
-    function learnSkill(sid) {
-      const cls = getClass();
-      if (!cls.skillIds.includes(sid)) return;
-      const sk = SKILLS_DB[sid];
-      const parent = skillParent(SKILL_TREES[cls.id], sid);
-      if (!isSkillUnlocked(sid) && parent && !isSkillUnlocked(parent)) {
-        showToast(`Сначала изучи «${SKILLS_DB[parent].name}»`);
-        return;
+      for(const n of nodes){
+        const [x,y]=pos11(n),name=name11(n),lit=on(n),ok=ready(n),here=selected===n.id,focus=hot===n.id;
+        const tint=lit?'#70ffb1':ok?'#ffda80':'#448465',pin=pins.indexOf(n.id),r=n.arm===-1?36:n.leaf?24:29;
+        const state=lit?'Изучено':ok?'Можно изучить':'Закрыто',visible=!query||name.toLocaleLowerCase('ru').includes(query);
+        pieces.push('<g data-talent="'+n.id+'" role="button" aria-pressed="'+here+'" aria-label="'+esc11(name+' · '+state)+'" tabindex="'+(here?0:-1)+'" transform="translate('+x+' '+y+')" opacity="'+(visible||here?1:.28)+'"><title>'+esc11(name+' · '+state)+'</title>');
+        pieces.push('<rect x="-53" y="-39" width="106" height="99" fill="transparent"/>');
+        if(lit||here)pieces.push('<rect x="-36" y="-36" width="72" height="72" rx="9" fill="'+tint+'" opacity=".09"/>');
+        if(here||focus)pieces.push('<path d="M-39 -25V-39H-25M25 -39H39V-25M39 25V39H25M-25 39H-39V25" fill="none" stroke="#fff4ba" stroke-width="3"/>');
+        pieces.push('<rect x="-'+r+'" y="-'+r+'" width="'+r*2+'" height="'+r*2+'" rx="'+(n.leaf?12:4)+'" fill="'+(lit?'url(#glass11)':ok?'#342e1b':'#0b211f')+'" stroke="'+tint+'" stroke-width="'+(lit||ok?2.6:1.6)+'"/>');
+        pieces.push('<g opacity="'+(lit||ok||here?1:.58)+'" transform="scale('+(n.leaf ? .79:n.arm<0?1.18:1)+')">'+ink11(n)+'</g>');
+        if(pin>=0||lit||ok){
+          const label=pin>=0?String(pin+1):lit?'✓':String(n.cost);
+          pieces.push('<rect x="'+(r-11)+'" y="'+(-r-6)+'" width="18" height="18" rx="4" fill="'+(pin>=0?'#aff7ff':tint)+'"/>'+text(r-2,-r+7,label,'#09291b',13));
+        }
+        const lines=wrap11(name);
+        pieces.push('<rect x="-56" y="34" width="112" height="'+(lines.length*14+4)+'" rx="5" fill="#071d19" opacity=".95"/>');
+        lines.forEach((t,i)=>pieces.push(text(0,47+14*i,t,here?'#fff5b9':lit?'#bcffce':ok?'#ffe5a9':'#a2beb2',t.length>12?11:12)));
+        pieces.push('</g>');
       }
-      if (isSkillUnlocked(sid)) { showToast('Уже изучен!'); return; }
-      if (player.level < sk.reqLevel) { showToast(`Нужен Lv. ${sk.reqLevel}`); return; }
-      if (player.col < sk.reqCol) { showToast(`Нужно ${sk.reqCol} Col`); return; }
-      player.col -= sk.reqCol;
-      player.unlockedSkills[sid] = true;
-      if (!player.skillMastery) player.skillMastery = {};
-      player.skillMastery[sid] = { level: 0, exp: 0 };
-      playSound('levelup');
-      addLog(`📚 [СКИЛЛ] Изучен: ${sk.name}!`, 'quest');
-      showToast(`Изучен: ${sk.name}`);
-      openSkillsModal(); updateHUD(); saveGameAuto();
+      return pieces.join('')+'</svg>';
     }
-
-    /* ═══════════════════════════════════════════════════════════════
+    const view11={id:null,k:1,x:0,y:0,query:'',touch:new Map(),skip:false,attached:false};
+    function transform11(){
+      const v=view11,area=ui8('pan11'),w=area.clientWidth,h=area.clientHeight;
+      if(!w||!h)return;
+      const limit=(z,a,b)=>Math.max(a,Math.min(z,b));
+      v.x=limit(v.x,Math.min((w-field11.w*v.k)/2,w-field11.w*v.k-24),Math.max(24,(w-field11.w*v.k)/2));
+      v.y=limit(v.y,Math.min((h-field11.h*v.k)/2,h-field11.h*v.k-24),Math.max(24,(h-field11.h*v.k)/2));
+      ui8('sheet11').style.transform='translate('+v.x+'px,'+v.y+'px) scale('+v.k+')';
+      ui8('fit11').textContent=Math.round(100*v.k)+'%';
+    }
+    function fit11(focus=false){
+      const v=view11,p=ui8('pan11'),w=p.clientWidth,h=p.clientHeight;
+      if(!w||!h)return;
+      const [x,y]=focus?pos11(book11().index[v.id]):[field11.w/2,field11.h/2];
+      v.k=focus?Math.min(1.45,Math.max(.92,v.k)):Math.max(.14,Math.min(w/field11.w,h/field11.h,1.35));
+      v.x=w/2-x*v.k;v.y=h/2-y*v.k;transform11();
+    }
+    function scale11(z,from,to=from){
+      const v=view11,area=ui8('pan11'),k=Math.max(.14,Math.min(2.6,z));
+      from??={x:area.clientWidth/2,y:area.clientHeight/2};to??=from;
+      v.x=to.x-(from.x-v.x)*k/v.k;v.y=to.y-(from.y-v.y)*k/v.k;v.k=k;transform11();
+    }
+    function paint11(){
+      const v=view11,g=book11(),n=g.index[v.id],s=SKILLS_DB[n.id],wallet=purse11(),on=!!isSkillUnlocked(n.id),pins=skillPins();
+      ui8('sheet11').innerHTML=sky11(n.id,null,v.query);
+      ui8('job11').textContent=getClass().name+'   /   УР. '+player.level+'   ·   '+g.nodes.filter(z=>isSkillUnlocked(z.id)).length+' / '+g.nodes.length;
+      ui8('points11').innerHTML='<b>◆ '+wallet.free+'</b> <span>очков</span> ⓘ';
+      const avail=g.nodes.filter(t=>canStudy11(t,wallet.free));
+      ui8('available11').textContent='Доступно · '+avail.length;
+      ui8('available11').disabled=!avail.length;
+      ui8('refund11').disabled=!wallet.spent||combatState.active;
+      ui8('branch11').value=String(n.arm);
+      const q=ui8('quick11');q.replaceChildren();
+      for(let i=0;i<4;i++){
+        const linked=g.index[pins[i]],btn=line8(q,'button','');
+        btn.title=linked?name11(linked):'Закрепи изученный приём';
+        btn.setAttribute('aria-label','Ячейка '+(i+1)+' · '+btn.title);
+        btn.disabled=!linked;btn.innerHTML=linked?seal11(linked):'＋';
+        if(linked)btn.onclick=()=>choose11(linked.id,true);
+      }
+      const basket=ui8('detail11');basket.replaceChildren();
+      line8(basket,'div','','magnify11').innerHTML=seal11(n);
+      const copy=line8(basket,'div','','copy11');
+      const kind=n.leaf?'Пассивный':n.arm===-1?'Базовый приём':s.once?'Финальная техника':'Приём';
+      line8(copy,'small',(n.arm<0?'Исток':g.arms[n.arm].title)+'  /  '+kind+'  ·  Ур. '+n.level);
+      line8(copy,'h3',name11(n));
+      const info=n.leaf?traits11[n.arm][n.step-6][1]:explain11(s);
+      const power=s?.cd&&n.step<6&&!(n.arm===0&&n.step===5)?Math.round(s.dmgMult*100)+'%'+(s.multiHits?' × '+s.multiHits:'')+' силы. ':'';
+      line8(copy,'p',power+info);
+      if(!n.leaf){
+        const m=player.skillMastery?.[n.id]||{level:0,exp:0};
+        line8(copy,'span',skillSigns[getSkillElement(n.id)]+'  ·  '+getEffectiveMpCost(n.id)+' MP'+(s.cd?'  ·  Откат '+s.cd+' х.':'')+(on?'  ·  Мастерство '+m.level+' ('+m.exp+'/10)':''));
+      }
+      const actions=line8(basket,'div','','commit11');
+      if(on){
+        line8(actions,'small',n.leaf?'✓ Бонус действует':n.arm<0?'✓ Доступен с начала':paid11(n.id)?'✓ Изучено':'✓ Получено ранее');
+        if(!n.leaf){
+          const pinned=pins.includes(n.id);
+          const btn=line8(actions,'button',pinned?'Открепить':pins.length===4?'Заменить в ячейке':'Закрепить','accept11');
+          btn.onclick=()=>{
+            if(!pinned&&pins.length===4){
+              popup11('Выбери замену',box=>pins.forEach((id,i)=>{
+                const b=line8(box,'button',(i+1)+' · '+name11(g.index[id]));
+                b.onclick=()=>{if(!ownsSession()||!isSkillUnlocked(n.id))return;player.skillPins=pins.map((t,j)=>i===j?n.id:t);saveGameAuto();if(combatState.active)renderCombatButtons();hide11();paint11()};
+              }));return;
+            }
+            pinSkill(n.id);paint11();
+          };
+        }
+      }else{
+        const needs=needs11(n);
+        if(needs.length){
+          const row=line8(actions,'div','Нужно изучить ','keys11');
+          needs.forEach(id=>{line8(row,'button',name11(g.index[id])).onclick=()=>choose11(id,true)});
+        }
+        const reason=combatState.active?'После боя':player.level<n.level?'Нужен ур. '+n.level:wallet.free<n.cost?'Не хватает ◆ '+(n.cost-wallet.free):'Изучить';
+        const btn=line8(actions,'button',reason+'  ·  ◆ '+n.cost,'accept11');
+        btn.disabled=combatState.active||!canStudy11(n,wallet.free);
+        btn.onclick=()=>{if(learnSkill(n.id)){paint11();message11('Изучено · '+name11(n))}};
+      }
+    }
+    function message11(text){
+      ui8('count11').textContent=text;ui8('next11').textContent=view11.query?(text==='Совпадений нет'?'Нет':/^\d+ из/.test(text)?text.replace(' из ','/')+' ›':'Далее'):'Далее';
+    }
+    function choose11(id,center=false){
+      if(!book11().index[id])return;
+      view11.id=id;paint11();if(center)fit11(true);
+    }
+    function hide11(){ui8('aux11').hidden=true;ui8('aux11').replaceChildren()}
+    function popup11(title,draw){
+      const panel=ui8('aux11');panel.replaceChildren();panel.hidden=false;
+      const box=line8(panel,'section','');
+      line8(box,'h3',title);draw(box);
+      const close=line8(box,'button','Назад к древу');close.onclick=hide11;close.focus();
+      panel.onclick=e=>{if(e.target===panel)hide11()};
+    }
+    function helpTree11(){
+      popup11('Как развивать героя',box=>{
+        const values=earned11();
+        for(const [i,t] of ['На старте','За уровень после первого','За каждые 10 побед, до 15','По 2 за каждого нового босса этажа','За 3 суммарных ранга мастерства, до 10'].entries()){
+          const row=line8(box,'div',t,'source11');line8(row,'b','+'+values[i]);
+        }
+        line8(box,'p','Зелёные узлы изучены. Золотые доступны, цифра показывает стоимость. Выбери закрытый узел, чтобы подсветить весь путь. Если сходятся несколько линий, нужны все указанные навыки.');
+        line8(box,'p','Круглые узлы дают постоянные бонусы. Закрепи до четырёх боевых приёмов. Остальные доступны в резерве. Каждые 10 применений повышают мастерство. Откат отсчитывается по следующим ходам и сбрасывается после боя.');
+        line8(box,'p','Три разных навыка подряд завершают связку. Удар получает +40% силы, лечение возвращает ещё 12% HP, защита или восстановление маны дают ещё 20% MP. Чередуй разные стихии для суперудара. За 100 очков комбо он доступен в бою.');
+        line8(box,'p','Масштаб меняется колесом, щипком и кнопками + / −. Нажми на процент, чтобы увидеть всю карту. Стрелки перемещают выбор. Во время боя можно менять закрепления, а обучаться и сбрасывать дерево можно между боями.');
+      });
+    }
+    function attach11(){
+      const v=view11,p=ui8('pan11'),t=v.touch;
+      if(v.attached)return;v.attached=true;
+      const coords=e=>{const box=p.getBoundingClientRect();return {x:e.clientX-box.left,y:e.clientY-box.top}};
+      const dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
+      const midpoint=(a,b)=>({x:(a.x+b.x)/2,y:(a.y+b.y)/2});
+      p.addEventListener('wheel',e=>{
+        e.preventDefault();scale11(v.k*Math.exp(-Math.sign(e.deltaY)*.145),coords(e));
+      },{passive:false});
+      p.onpointerdown=e=>{
+        if(e.button!==0||t.size>=2)return;
+        if(!t.size){v.skip=false;v.down=coords(e);v.chosen=e.target.closest('[data-talent]')?.dataset.talent}
+        else v.skip=true;
+        t.set(e.pointerId,coords(e));p.setPointerCapture(e.pointerId);
+      };
+      p.onpointermove=e=>{
+        const before=t.get(e.pointerId);if(!before)return;
+        const now=coords(e),old=[...t.values()];t.set(e.pointerId,now);
+        if(t.size===2){
+          const fresh=[...t.values()];
+          scale11(v.k*dist(...fresh)/Math.max(1,dist(...old)),midpoint(...old),midpoint(...fresh));
+        }else if(v.skip||dist(now,v.down)>5){
+          v.skip=true;v.x+=now.x-before.x;v.y+=now.y-before.y;transform11();
+        }
+      };
+      p.onpointerup=e=>{
+        if(!t.delete(e.pointerId))return;
+        if(!t.size&&!v.skip&&v.chosen)choose11(v.chosen,v.k<.45);
+      };
+      p.onlostpointercapture=p.onpointercancel=e=>{t.delete(e.pointerId);v.skip=true};
+      p.onclick=e=>{if(e.detail===0){const id=e.target.closest('[data-talent]')?.dataset.talent;if(id)choose11(id)}};
+      p.onkeydown=e=>{
+        const vec={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowDown:[0,1],ArrowUp:[0,-1]}[e.key];
+        if(!vec)return;e.preventDefault();
+        const g=book11(),o=g.index[v.id],score=n=>{
+          const x=n.x-o.x,y=n.y-o.y;
+          return x*vec[0]+y*vec[1]>0?Math.hypot(x,y)+2*Math.abs(x*vec[1]-y*vec[0]):Infinity;
+        };
+        const target=g.nodes.slice().sort((a,b)=>score(a)-score(b))[0];
+        if(isFinite(score(target))){choose11(target.id,true);p.querySelector('[aria-pressed=true]')?.focus({preventScroll:true})}
+      };
+      ui8('fit11').onclick=()=>fit11(false);ui8('center11').onclick=()=>fit11(true);
+      ui8('plus11').onclick=()=>scale11(v.k*1.25);ui8('less11').onclick=()=>scale11(v.k/1.25);
+      ui8('help11').onclick=ui8('points11').onclick=helpTree11;
+      ui8('branch11').onchange=e=>{
+        const i=+e.target.value;v.query=ui8('find11').value='';message11('');
+        choose11(i<0?book11().root:book11().arms[i].list[2],i>=0);
+        if(i<0)fit11();
+      };
+      const find=(next)=>{
+        const term=ui8('find11').value.trim().toLocaleLowerCase('ru');v.query=term;
+        if(!term){paint11();message11('');return}
+        const hits=book11().nodes.filter(n=>name11(n).toLocaleLowerCase('ru').includes(term));
+        if(!hits.length){message11('Совпадений нет');paint11();return}
+        const i=next?(hits.findIndex(n=>n.id===v.id)+1)%hits.length:0;
+        choose11(hits[i].id,true);message11((i+1)+' из '+hits.length);
+      };
+      ui8('find11').oninput=()=>find(false);
+      ui8('find11').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();find(true)}};
+      ui8('next11').onclick=()=>find(true);
+      ui8('available11').onclick=()=>{
+        const hits=book11().nodes.filter(n=>canStudy11(n,purse11().free));
+        v.query=ui8('find11').value='';
+        if(!hits.length)return;const i=(hits.findIndex(n=>n.id===v.id)+1)%hits.length;
+        choose11(hits[i].id,true);message11((i+1)+' из '+hits.length);
+      };
+      ui8('refund11').onclick=()=>{
+        popup11('Вернуть '+purse11().spent+' очк. развития?',box=>{
+          line8(box,'p','Все узлы, изученные за очки, закроются. Мастерство, стартовый навык и ранее купленные за Col приёмы останутся. Закрепления закрытых навыков снимутся.');
+          line8(box,'button','Подтвердить сброс','accept11').onclick=()=>{if(refund11()){hide11();choose11(book11().root);fit11();message11('Очки возвращены')}};
+        });
+      };
+      window.addEventListener('resize',()=>{if(ui8('modal-skills').classList.contains('active'))fit11(p.clientWidth<700)});
+    }
+    function openSkillsModal(){
+      if(!player)return;
+      attach11();hide11();const g=book11(),v=view11;
+      v.touch.clear();v.id=g.root;v.query=ui8('find11').value='';message11('');
+      const select=ui8('branch11');select.replaceChildren();select.add(new Option('Все ветки',-1));
+      g.arms.forEach((a,i)=>select.add(new Option(a.title,i)));
+      openModal('modal-skills');paint11();
+      const p=ui8('pan11');v.k=.97;fit11(p.clientWidth<700);
+      requestAnimationFrame(()=>{if(ui8('modal-skills').classList.contains('active'))fit11(p.clientWidth<700)});
+      ui8('modal-skills').querySelector('.modal-close-btn').focus({preventScroll:true});
+    }
+    /*
        TELEPORT
        ═══════════════════════════════════════════════════════════════ */
 
@@ -9901,12 +10402,12 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       const e=combatState.enemy, d=e?.duel;
       if(!d)return calculateDamage(atk,def,crit);
       d.hit=true;
-      const scale=modes1[d.mode][1]*(d.exposed?1.55:1)*(d.intent==='guard'&&!d.breach ? .55 : 1);
+      const scale=boost11(e)*modes1[d.mode][1]*(d.exposed?(trait11(3,2)?1.75:1.55):1)*(d.intent==='guard'&&!d.breach ? .55 : 1);
       return Math.max(1,Math.round(calculateDamage(atk,def,crit)*scale));
     }
     function drawDuel1(c){
       const e=combatState.enemy;
-      const d=e.duel??={mode:0,focus:0,limit:e.isBoss?6:4,pressure:0,cool:0,busy:false};
+      const d=e.duel??={mode:0,focus:trait11(5,0)?1:0,limit:e.isBoss?6:4,pressure:0,cool:0,busy:false};
       d.intent=plan1(e);
       const face=ui8('enemy-avatar');
       if(face.dataset.form!==String(e.artIndex??120)){
@@ -9920,7 +10421,7 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       line8(pane,'span',hint);
       const block=line8(c,'div','','strategy1');
       const stats=line8(block,'div','','meters1');
-      for(const [text,value,max] of [[d.exposed?'Уязвимость +55%':'Стойкость',d.exposed?0:d.limit-d.pressure,d.limit],['Фокус',d.focus,3]]){
+      for(const [text,value,max] of [[d.exposed?(trait11(3,2)?'Уязвимость +75%':'Уязвимость +55%'):'Стойкость',d.exposed?0:d.limit-d.pressure,d.limit],['Фокус',d.focus,3]]){
         const part=line8(stats,'div','');
         line8(part,'span',text+'  '+value+'/'+max);
         const bar=line8(part,'div','');
@@ -9934,7 +10435,7 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
         const [,power,pierce]=tells1[d.intent];
         const heavy=d.intent==='boss'?FLOOR_BOSS_PHASES[e.phaseIndex].heavyAtkMult:1;
         const chill=e.effects?.chill?.turns>0?EFFECTS_DB.chill.atkMult:1;
-        const forecast=estimate1(e.atk*power*chill*heavy*getWorldEnemyAtkMult(),getTotalDef()*pierce,modes1[i][2]);
+        const forecast=estimate1(e.atk*power*chill*heavy*getWorldEnemyAtkMult(),getTotalDef()*pierce,modes1[i][2]*reduce11(e,d.intent==='boss',false),e.shield11||0);
         warning.textContent='Ход '+(1+(e.round9||0))+' · '+name+(power?'  /  '+forecast+' HP без блока':'');
 
         Array.from(modes.children).forEach((el,k)=>el.setAttribute('aria-pressed',String(i===k)));
@@ -9943,7 +10444,8 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       pick(d.mode);
       const guide=line8(block,'details','');
       line8(guide,'summary','Правила поединка');
-      line8(guide,'p','Меняй стойку перед действием бесплатно. Удары и атакующие навыки дают 1 фокус и снимают 1 стойкость. Блок даёт фокус и до 8 MP. Пролом тратит 3 фокуса, бьёт с силой 180% и снимает 3 стойкости. На нуле враг теряет ход и получает на 55% больше урона от следующей атаки. Ярость босса можно отложить, но не отменить.');
+      const duelHelp11=line8(guide,'p','Меняй стойку перед действием бесплатно. Удары и атакующие навыки дают 1 фокус и снимают 1 стойкость. Блок даёт фокус и до 8 MP. Пролом тратит 3 фокуса, бьёт с силой 180% и снимает 3 стойкости. На нуле враг теряет ход и получает на 55% больше урона от следующей атаки. Ярость босса можно отложить, но не отменить.');
+      duelHelp11.textContent=duelHelp11.textContent.replace('до 8 MP',trait11(1,1)?'до 12 MP':'до 8 MP').replace('снимает 3 стойкости',trait11(3,3)?'снимает 4 стойкости':'снимает 3 стойкости').replace('на 55%',trait11(3,2)?'на 75%':'на 55%');
       line8(guide,'p','Парирование отражает выпад и прокол, даёт 2 фокуса и снимает 2 стойкости. Затем оно недоступно два хода. Против замаха и ярости используй защиту. Питомец и периодический урон не расходуют уязвимость.');
       const parry=createActionButton(d.cool?'Парирование · '+d.cool:'Парировать','counter1',()=>special1(true));
       parry.disabled=!!d.cool||!['cut','thrust'].includes(d.intent);
@@ -9956,7 +10458,10 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       if(!combatState.active||!d||d.busy)return;
       if(counter?(d.cool||!['cut','thrust'].includes(d.intent)):d.focus<3)return;
       d.counter=counter;d.breach=!counter;
-      if(counter)d.cool=3;else d.focus-=3;
+      if(counter){
+        d.cool=3;e.riposte11=(e.round9||0)+1;
+        if(trait11(5,2))player.mp=Math.min(getTotalMaxMp(),player.mp+6);
+      }else d.focus-=3;
       combatState.isDefending=false;
       const damage=stanceDamage1(getTotalAtk()*(counter?1.05:1.8),e.def*(counter ? .7 : .25));
       e.hp-=damage;playSound('slash');spawnFloatingNumber('−'+damage,'floating-crit');
@@ -9974,10 +10479,11 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       d.cool=Math.max(0,d.cool-1);
       if(d.hit){
         d.exposed=false;
-        d.pressure+=d.counter?2:d.breach?3:1;
+        d.pressure+=d.counter?2:d.breach?(trait11(3,3)?4:3):1;
         if(d.pressure>=d.limit){
           d.breakNow=d.exposed=true;d.pressure=0;
-          addLog('[ПРОБОЙ] Враг теряет ход. Следующая атака +55%.','legendary');
+          if(trait11(5,3))player.mp=Math.min(getTotalMaxMp(),player.mp+10);
+          addLog('[ПРОБОЙ] Враг теряет ход. Следующая атака +'+(trait11(3,2)?75:55)+'%.','legendary');
         }
       }
       d.focus=Math.min(3,d.focus+(d.counter?2:d.breach?0:d.hit||combatState.isDefending?1:0));
@@ -9986,7 +10492,10 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
     function received1(e,atk,def,heavy){
       const d=e.duel,block=combatState.isDefending;
       const [,power,pierce]=tells1[heavy?'boss':d.intent];
-      return Math.max(1,Math.round(calculateDamage(atk*power,def*pierce)*modes1[d.mode][2]*(block ? .62 : 1)));
+      const damage=Math.max(1,Math.round(calculateDamage(atk*power,def*pierce)*modes1[d.mode][2]*(block ? .62 : 1)*reduce11(e,heavy,block)));
+      const absorbed=Math.min(damage,e.shield11||0);
+      if(absorbed){e.shield11-=absorbed;addLog('Щит поглотил '+absorbed+' урона.','heal')}
+      return damage-absorbed;
     }
     function afterRound1(){
       if(!combatState.active||!combatState.enemy)return;
@@ -10132,8 +10641,8 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
       document.documentElement.classList.toggle('phone1',compact);
     }
     // Отдельный расчёт без запуска боя, выдачи XP и изменений героя.
-    function estimate1(atk,def,k){
-      return [.85,1.15].map(v=>Math.max(1,Math.round(k*Math.max(1,Math.round(v*atk-.7*def))))).join('–');
+    function estimate1(atk,def,k,shield=0){
+      return [.85,1.15].map(v=>Math.max(0,Math.max(1,Math.round(k*Math.max(1,Math.round(v*atk-.7*def))))-shield)).join('–');
     }
     function adminLab1(c){
       const toolbar=line8(c,'div','','labToolbar1');
@@ -10158,10 +10667,10 @@ body .modal-overlay[id] :is(.award82,#page82,.frame82 .tile82,.gift81,.pack81,.o
         for(let i=0;i<5;i++){
           const [name,mult,pierce]=tells1[plan1({...e,round9:i})];
           line8(grid,'span',(i+1)+'. '+name);
-          for(const [,out,inc] of modes1)line8(grid,'span',estimate1(e.atk*mult*getWorldEnemyAtkMult(),getTotalDef()*pierce,inc));
+          modes1.forEach(([,out,inc],mode)=>line8(grid,'span',estimate1(e.atk*mult*getWorldEnemyAtkMult(),getTotalDef()*pierce,inc*reduce11({duel:{intent:plan1({...e,round9:i}),mode}},false,false))));
         }
         line8(grid,'b','Атака героя');
-        for(const [,out] of modes1)line8(grid,'b',estimate1(getTotalAtk()*(player.classId==='swordsman'?1.15:1),e.def,out));
+        modes1.forEach(([,out],mode)=>line8(grid,'b',estimate1(getTotalAtk()*(player.classId==='swordsman'?1.15:1),e.def,out*boost11({duel:{mode},isBoss:e===BOSSES_DB[+floor.value]}))));
       }
       function change(){
         const n=Number(floor.value);
@@ -12132,7 +12641,7 @@ function renderBagGrid() {
     </div>
     <div style="font-size:0.85rem; color:var(--cyan-neon); margin-top:6px;">ЭТАЖИ (1-100)</div>
     <div class="statusAtlas1">${fp}</div>
-    <button class="sao-btn btn-skill" style="padding:10px; font-size:0.9rem;" onclick="closeModal('modal-status'); openSkillsModal();">📚 ИЗУЧИТЬ СКИЛЛЫ</button>
+    <button class="sao-btn btn-skill" style="padding:10px; font-size:0.9rem;" onclick="closeModal('modal-status'); openSkillsModal();">Древо навыков · ${unlockedCount}/${totalSkills} приёмов · ◆ ${purse11().free}</button>
     <button class="sao-btn btn-race" style="padding:10px; font-size:0.9rem;" onclick="closeModal('modal-status'); openRaceChangeModal();">🧑 СМЕНИТЬ РАСУ (10 ДК)</button>
     <button class="sao-btn btn-teleport" style="padding:10px; font-size:0.9rem;" onclick="closeModal('modal-status'); openTeleportModal();">Открыть атлас</button>
   `;}
@@ -12394,10 +12903,11 @@ function renderBagGrid() {
       const active=document.querySelectorAll('.modal-overlay.active');
       if(active.length!==1)return;
       const id=active[0].id;
-      if(['modal-inventory','modal-donate','modal-admin','modal-shop','modal-chronicles','modal-achievements','modal-trail','modal-lily','modal-hall','modal-winter93'].includes(id)){
+      if(id==='modal-skills'&&!ui8('aux11').hidden){event.preventDefault();hide11();return}
+      if(['modal-skills','modal-inventory','modal-donate','modal-admin','modal-shop','modal-chronicles','modal-achievements','modal-trail','modal-lily','modal-hall','modal-winter93'].includes(id)){
         event.preventDefault();
         closeModal(id);
-        document.getElementById(id==='modal-inventory'?'btn-open-inventory':id==='modal-trail'?'trail-link':id==='modal-hall'?'online92':'main-toggle').focus({preventScroll:true});
+        document.getElementById(id==='modal-skills'?'btn-open-skills':id==='modal-inventory'?'btn-open-inventory':id==='modal-trail'?'trail-link':id==='modal-hall'?'online92':'main-toggle').focus({preventScroll:true});
       }
     });
     function closeModal(id) { if(id==='modal-hall')leaveHall();playSound('click'); document.getElementById(id).classList.remove('active'); }
@@ -12443,7 +12953,7 @@ function renderBagGrid() {
         const isEnvell = ['hacker', 'defender', 'envell_killer', 'envell_mage', 'electron'].includes(cls.id);
         const card = document.createElement('button');
         card.className = `class-card ${isEnvell ? 'envell' : ''} ${cls.id === selectedClass ? 'selected' : ''}`;
-        card.innerHTML = `<div class="class-icon">${cls.icon}</div><div class="class-name">${cls.name}</div><div class="class-desc">${cls.desc}</div><div class="class-stats"><span>HP ${cls.hp}</span><span>ATK ${cls.atk}</span><span>DEF ${cls.def}</span><span>CRIT ${cls.crit}%</span><span>${cls.skillIds.length} навыков</span></div>`;
+        card.innerHTML = `<div class="class-icon">${cls.icon}</div><div class="class-name">${cls.name}</div><div class="class-desc">${cls.desc}</div><div class="class-stats"><span>HP ${cls.hp}</span><span>ATK ${cls.atk}</span><span>DEF ${cls.def}</span><span>CRIT ${cls.crit}%</span><span>${cls.skillIds.length} приёмов и 24 таланта</span></div>`;
         card.onclick = () => { selectedClass = cls.id; playSound('click'); renderClassOptions(); };
         card.setAttribute('aria-pressed',String(card.classList.contains('selected')));
         g.appendChild(card);
@@ -12563,7 +13073,7 @@ function renderBagGrid() {
       const race = RACES_DB[selectedRace];
       const genderTxt = selectedGender === 'female' ? '♀' : '♂';
       addLog(`[СИСТЕМА] Добро пожаловать, ${player.name}! ${genderTxt}`, 'system');
-      addLog(`[КЛАСС] ${cls.name} — ${WEAPON_TYPES[cls.weaponType]?.name || 'меч'}, ${cls.skillIds.length} навыков`, 'system');
+      addLog(`[КЛАСС] ${cls.name} — ${WEAPON_TYPES[cls.weaponType]?.name || 'меч'}, ${cls.skillIds.length} приёмов и 24 таланта`, 'system');
       addLog(`[РАСА] ${race.icon} ${race.name} — ${race.bonusText}`, 'race');
       addLog(`[МИР] 100 этажей, 10 биомов, 20 боссов. Ищи Лили в лесу!`, 'quest');
       updateOracle(`Приветствую, ${player.name}. Я — Оракул Кардинала. Я буду помогать тебе на пути к вершине Айнкрада.`);
@@ -12937,7 +13447,7 @@ function renderBagGrid() {
       return;
     }
     if (comboState.lastElement && comboState.lastElement !== element) {
-      comboState.value = Math.min(100, comboState.value + 25);
+      comboState.value = Math.min(100, comboState.value + (trait11(2,2)?30:25));
       if (comboState.value >= 100 && !comboState.ultimateReady) {
         comboState.ultimateReady = true;
         playSound('levelup');
