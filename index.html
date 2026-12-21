@@ -4979,9 +4979,8 @@ body #modal-skills:not(.active){visibility:hidden}
   </style>
 <style>
 /* 1.2 · Первый шаг */
-#account-overlay #sample12,#main-menu #guideLink12{color:#92f2d2;background:#133e3c;border:1px solid #347165;border-radius:11px}
-#account-overlay #sample12{cursor:pointer;min-height:44px;font:600 14px/1.3 system-ui;padding:10px 19px;margin-top:12px;flex-shrink:0}
-#account-overlay #sample12:hover,#main-menu #guideLink12:hover{background:#1b524e}
+#main-menu #guideLink12{color:#92f2d2;background:#133e3c;border:1px solid #347165;border-radius:11px}
+#main-menu #guideLink12:hover{background:#1b524e}
 body dialog#school12{padding:0;margin:auto;position:fixed;inset:0;width:min(690px,95vw);max-width:100vw;max-height:92vh;max-height:92dvh;background:#0b1c25;color:#effaf8;border:1px solid #43645f;border-radius:20px;box-shadow:0 28px 90px #000b;font:15px/1.5 system-ui,sans-serif;overflow:hidden;text-align:left;color-scheme:dark;--a:#96e6c6;--g:#ffdf9f;--b:#2a494d;--pad:clamp(16px,3vw,28px)}
 #school12:not([open]){display:none}
 #school12[open]{display:flex;flex-direction:column}
@@ -5394,7 +5393,6 @@ body dialog#school12[data-view=book]{width:min(920px,95vw);height:min(710px,92dv
       <button class="link13" type="button" id="account-switch" hidden>Войти с другой почтой</button>
       <button class="link13" type="button" id="account-retry" hidden onclick="location.reload()">Повторить подключение</button>
     </form>
-    <button type="button" id="sample12">✧　Обучение без входа</button>
     <small>AINCRAD CHRONICLES　 /　 V 1.7</small></div>
   </div>
   <div class="creation-overlay" id="creation-overlay">
@@ -14702,7 +14700,7 @@ function renderBagGrid() {
       for(const [id,dest] of [['login13','login'],['register13','register'],['forgot13','reset'],['back13','login']]){
         by(id).onclick=()=>{if(!busy&&screen!==dest)show(dest)};
       }
-      const unavailable=()=>{msg('Сервис аккаунтов недоступен. Проверь подключение. Обучение можно пройти без входа.','error');retry.hidden=false};
+      const unavailable=()=>{msg('Сервис аккаунтов недоступен. Проверь подключение и повтори попытку.','error');retry.hidden=false};
       form.addEventListener('submit',async e=>{
         e.preventDefault();
         if(busy||!['login','register','reset'].includes(screen))return;
@@ -15992,10 +15990,10 @@ const academy12=(()=>{
     if(backTo)backTo.focus({preventScroll:true});
     hero=null;
   }
-  function show(guest){
-    if(!guest&&(!player||player.hp<=0||!ownsSession()))return false;
-    hero=guest?null:player;
-    backTo=ui8(guest?'sample12':'main-toggle');
+  function show(){
+    if(!ownsSession()||!player||player.hp<=0)return false;
+    hero=player;
+    backTo=ui8('main-toggle');
     if(gameMenu.open)gameMenu.close();
     if(!dlg.open)dlg.showModal();
     return true;
@@ -16019,20 +16017,20 @@ const academy12=(()=>{
     if(art!==null){const face=put(pic,'img');face.alt='';face.src=portrait1(art)}
     return pic;
   }
-  function start(fresh=false,guest=false,forceIntro=false){
-    if(!show(guest))return;
+  function start(fresh=false,forceIntro=false){
+    if(!show())return;
     if(live()&&combatState.active){guide(2);return}
     arm=[3,4,5].includes(hero?.lesson12?.arm)?hero.lesson12.arm:3;
-    if(!forceIntro&&!guest&&!fresh&&saved()){lesson(saved());return}
+    if(!forceIntro&&!fresh&&saved()){lesson(saved());return}
     step=0;
-    frame('intro','Первый шаг',hero?'ОРАКУЛ КАРДИНАЛА':'ГОСТЕВАЯ ТРЕНИРОВКА');
+    frame('intro','Первый шаг','ОРАКУЛ КАРДИНАЛА');
     banner(body,1,'ЭТАЖ 01　 /　 '+FLOORS_DATA[0].cityName,'Перед выходом за ворота');
     const page=put(body,'div','','page12');
     const base=name11(tree().index[tree().root]);
-    put(page,'p',hero?'Твой класс — '+getClass().name+'. Приём «'+base+'» уже доступен. Давай потренируемся перед выходом в поле.':'Попробуй пройти первый бой за мечника. Вход не нужен, гостевая тренировка не сохраняется.');
+    put(page,'p','Твой класс — '+getClass().name+'. Приём «'+base+'» уже доступен. Давай потренируемся перед выходом в поле.');
     const trail=put(page,'div','','track12');
     ['01　Путь в поле','02　Выбор навыка','03–05　Поединок','06　Привал'].forEach(s=>put(trail,'span',s));
-    put(page,'p','Учебные действия не меняют здоровье, предметы и навыки. Ошибаться можно.'+(hero?' Закрой окно крестиком, чтобы продолжить позже из меню.':''),'note12');
+    put(page,'p','Учебные действия не меняют здоровье, предметы и навыки. Ошибаться можно. Закрой окно крестиком, чтобы продолжить позже из меню.','note12');
     put(page,'p','В настоящей игре смерть героя окончательна. Перед боем проверь здоровье и запас зелий.','warn12');
     if(fresh){
       const news=put(page,'details');
@@ -16072,6 +16070,7 @@ const academy12=(()=>{
     for(let i=0;i<max;i++)put(dots,'i','',i<value?'lit12':'');
   }
   function lesson(n){
+    if(!live())return leave();
     step=n;solved=false;mark(n);
     const [title,task,answers,right]=drills[n],duel=n>=3&&n<=5;
     frame('practice','Урок '+n+' из 6','ПЕРВЫЙ ШАГ　 /　 ПРАКТИКА');
@@ -16091,7 +16090,7 @@ const academy12=(()=>{
     const grid=put(page,'div','','choices12'),feedback=put(page,'div','','feedback12');
     feedback.setAttribute('role','status');
     feedback.textContent=n===2?'Все три приёма доступны любому классу.':'Выбери действие. Если ошибёшься, Оракул подскажет следующий ход.';
-    button(foot,n===1?'К началу':'← Назад',()=>n===1?start(false,!hero,true):lesson(n-1));
+    button(foot,n===1?'К началу':'← Назад',()=>n===1?start(false,true):lesson(n-1));
     const next=button(foot,n===6?'Завершить ✓':'Дальше →',()=>{if(solved)n===6?finish():lesson(n+1)},'go12');next.disabled=true;
     function answer(btn,ok,tip){
       if(mode!=='practice'||step!==n||solved&&n!==2)return;
@@ -16124,15 +16123,16 @@ const academy12=(()=>{
     if(n&&id==='btn-open-skills')choose11(n.id,true);
   }
   function finish(){
+    if(!live())return leave();
     step=7;frame('done','Тренировка пройдена','ПЕРВЫЙ ШАГ　 /　 6 ИЗ 6');
     banner(body,1,'ПУТЬ ОТКРЫТ','Время выйти в поле');
     const page=put(body,'div','','page12');
     put(page,'p','Выпад удалось отразить, замах — заблокировать, а заслон — пробить. В настоящем бою порядок атак меняется. Перед каждым ходом проверяй намерение врага.');
     const node=skill(arm);
-    put(page,'p','Твой выбор в тренировке — «'+name11(node)+'». Очки остались у тебя. '+(live()?'Можно открыть этот узел и решить, стоит ли его изучать.':'После создания героя открой «Навыки» и найди этот приём.'),'note12');
+    put(page,'p','Твой выбор в тренировке — «'+name11(node)+'». Очки остались у тебя. Можно открыть этот узел и решить, стоит ли его изучать.','note12');
     if(live())button(page,'Открыть «'+name11(node)+'» →',()=>jump('btn-open-skills',node),'link12');
     button(foot,'Путеводитель',()=>guide(0));
-    button(foot,live()?'К игре →':'Ко входу →',leave,'go12');
+    button(foot,'К игре →',leave,'go12');
   }
   function chapters(){
     const f=hero?getCurrentFloor():1,z=ZONES_DB[hero?.currentZone]||ZONES_DB.town_f1;
@@ -16190,10 +16190,11 @@ const academy12=(()=>{
     ];
   }
   function guide(index=0,fromMenu=false){
-    if(fromMenu&&!show(false))return;
+    if(fromMenu&&!show())return;
+    if(!live())return leave();
     if(!fromMenu&&mode==='practice')return;
     topic=index;query='';
-    frame('book','Путеводитель','СПРАВОЧНИК　 /　 '+(hero?'ЭТАЖ '+getCurrentFloor():'ДЛЯ НОВИЧКОВ'));
+    frame('book','Путеводитель','СПРАВОЧНИК　 /　 ЭТАЖ '+getCurrentFloor());
     const articles=chapters(),layout=put(body,'div','','layout12'),side=put(layout,'div','','side12');
     const input=put(side,'input');input.type='search';input.placeholder='Поиск по темам';input.setAttribute('aria-label','Поиск по путеводителю');
     const nav=put(side,'nav');nav.setAttribute('aria-label','Статьи');
@@ -16222,14 +16223,13 @@ const academy12=(()=>{
     }
     input.oninput=()=>{query=norm(input.value);draw()};
     draw();
-    if(hero&&combatState.active)put(foot,'span','Тренировка доступна после боя.');
-    else button(foot,hero&&saved()?'Продолжить обучение':'Пройти обучение',()=>start(false,!hero));
-    button(foot,hero?'К игре →':'Ко входу →',leave,'go12');
+    if(combatState.active)put(foot,'span','Тренировка доступна после боя.');
+    else button(foot,saved()?'Продолжить обучение':'Пройти обучение',()=>start());
+    button(foot,'К игре →',leave,'go12');
   }
   skip.onclick=()=>{if(mode==='practice'||mode==='intro'){mark(-1);leave()}};
   exit.onclick=leave;
   dlg.addEventListener('cancel',e=>{e.preventDefault();leave()});
-  ui8('sample12').onclick=()=>start(false,true);
   ui8('guideLink12').onclick=()=>guide(combatState.active?2:0,true);
   ui8('tutorLink12').onclick=()=>start();
   return {start,label};
